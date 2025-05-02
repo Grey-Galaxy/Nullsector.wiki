@@ -2,10 +2,10 @@
 
 ## What is the Null Sector?
 A Space Station 14 server with a MRP ruleset.
-**Demonym:** Nullsec / Nullseccie
-**Arrangement:** MRP
-**Lore:** Separate / Unique
-**IP:** -in progress-
+* **Demonym:** Nullsec / Nullseccie
+* **Arrangement:** MRP
+* **Lore:** Separate / Unique
+* **IP:** -in progress-
 
 ## What is Null Sector about?
 Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and self-antagonism. In other words: we have standards.
