@@ -6,6 +6,8 @@ A Space Station 14 server with a MRP ruleset.
 * **Arrangement:** MRP
 * **Lore:** Separate / Unique
 * **IP:** -in progress-
+* **Acronym:** NS (Null Sector)
+* **Documentation:** NSB (Null Sector Bible, this document)
 
 ## What is Null Sector about?
 Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and self-antagonism. In other words: we have standards.
