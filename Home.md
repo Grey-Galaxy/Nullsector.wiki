@@ -8,9 +8,10 @@ A Space Station 14 server with a MRP ruleset.
 * **IP:** -in progress-
 * Additional documentation [here](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing).
 
-### Common Acronyms
+### Common Terminology
 * **Null Sector:** NS
 * **Null Sector Bible:** NSB
+* **Wastejoin(s):** Shitter(s)/Griefer(s)/Undesirable Person(s)
 
 ## What is Null Sector about?
 Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and self-antagonism. In other words: we have standards.
