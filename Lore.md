@@ -16,7 +16,7 @@ _^ You Are Here ^_<br/>
 **Capital :** Lark Station <br/>
 **Official Language :** None<br/>
 **Market :** Wildly Varies<br/>
-**Military :** Militia (Varies)<br/>
+**Military :** Small Militia (Varies)<br/>
 
 <br/>![Null Banner](https://github.com/user-attachments/assets/e718c18c-3441-4d24-abd6-c79acb0eb74b)
 
