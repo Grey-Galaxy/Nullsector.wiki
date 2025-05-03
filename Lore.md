@@ -2,6 +2,26 @@
 The galaxy is ruled by larger powers than the petty organizations of the Null Sector, all of whom bear little no interest. These powers hold the immense influence needed to facilitate a permanently ongoing conflict called the "Eternal War".
 <br/><img src="https://github.com/user-attachments/assets/646bce1f-8e8f-40b7-9cce-b2216ef4532a" width="500" height="500"/>
 
+# Second & Third Sectors
+Tucked into its galactic north-west corner, Sector 2 continues to remain embroiled in its own inward turmoil. Sector 3 has been predisposed with itself for much of its history, as it was and remains the battle grounds of between larger galactic powers that be. Authoritative planetary states dot many systems there as proxy states of the galactic premiers.
+
+# Rogue Sector
+A “mostly uninhabited” lawless region of space bordering Sectors 2 & 3. The Rogue safeguards groups of free-acting agents in the galaxy whom use the region’s lack of developed systems as places of retreat and zones of unregulated expansion; often at the dismay of its neighbors. Due to resting on the edge of the galaxy, the systems present in the region are old and generally uninhabitable with very few exceptions. Rogue Space is under the protection of the Rogue Sector organization(s).
+
+# Null Sector (the setting)
+A vast expanse of space infamously known as an empty and poor region of space that's actively scrapped of all its worth. Bordering the Armada to its Galactic-East, the wild frontier of the null sector is untamed, leaving mercenary and private security firms to act as Militia when Armadan Subsidiary crews investigate with malintent. The Null Sector has no government, and order is kept through economic incentives. Above all else, all Null Sector organizations fight for their own freedoms, commonly united in efforts against Armadan scout ships in lieu of the greatest, _uncompromising_ threat.
+<br/><img src="https://github.com/user-attachments/assets/2f2c81af-658c-4e95-b1e0-4455dab11594" width="200" height="200"/><br/>
+_^ You Are Here ^_<br/>
+**Government :** None<br/>
+**Capital :** Lark Station <br/>
+**Official Language :** None<br/>
+**Market :** Wildly Varies<br/>
+**Military :** Militia (Varies)<br/>
+
+<br/>![Null Banner](https://github.com/user-attachments/assets/e718c18c-3441-4d24-abd6-c79acb0eb74b)
+
+***
+
 # The Powers That Be
 ## The Armada
 <img src="https://github.com/user-attachments/assets/dbe5507c-fff6-469a-8d98-9d0162c00821" width="320" height="222"/><br/>
@@ -9,7 +29,7 @@ The galaxy is ruled by larger powers than the petty organizations of the Null Se
 **Capital :** Sector 1 <br/>
 **Official Language :** Niekroniak, Comm-Nac<br/>
 **Market :** None<br/>
-The Armada is a highly militarized totalitarian state with a linear command structure whose self-proclaimed goal is to establish order in the galaxy at all costs. It is a state consisting solely of a biological robotic-minded species, an artificially created sub-species used for diplomatic engagements, and the abducted organically reprogrammed populi taken as tribute from “Mezzer” worlds to be used as disposable warfront soldiery.
+The Armada is a military state with a linear command structure whose self-proclaimed goal is to establish order in the galaxy at all costs. It is a state consisting solely of a biological robotic-minded species, an artificially created sub-species used for diplomatic engagements, and the abducted organically reprogrammed populi taken as tribute from “Mezzer” worlds to be used as disposable warfront soldiery. The Armada's sole mission statement is to spread "Order" throughout the galaxy under totalitarian systems.
 
 It possess no external market, barring all trade between itself and the remainder of the galaxy. It consists of no financially-backed economy, as all individuals within the Armada amongst its most vital ranks robotically serve the state. Instead, the transfer of materials is conducted through a complex requisition - acquisition system.
 
