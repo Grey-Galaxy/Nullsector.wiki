@@ -20,4 +20,7 @@ Player freedom within the _bounds of reason_. To be a fun and more relaxed exper
 Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Player ships are allowed to justly defend themselves with lethal weapons, and antagonists aren't micro-managed.
 
 ## What is the lore about?
-The lore here is extensive and separates from traditional SS13/14 lore. However, Nanotrasen and Syndicate references that one would other servers are described as components that happen _elsewhere_ in the galaxy. Our server is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
+The [[Lore]] here is extensive and separates from traditional SS13/14 lore. However, Nanotrasen and Syndicate references that one would other servers are described as components that happen _elsewhere_ in the galaxy. Our server is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
+
+## What is new or unique here?
+Theres quite a bit; highly recommend that you check out the [[Things We Got]].
