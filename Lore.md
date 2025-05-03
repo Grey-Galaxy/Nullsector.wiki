@@ -16,8 +16,8 @@ It possess no external market, barring all trade between itself and the remainde
 The hybridized language of Armadan-Common “Comm-Nac” was created for the purpose of allowing Armadan officials to communicate with delegates outside the state. Their hegemony over technology and galactic space overall has left much of what’s left of the galaxy embittered to their presence. Too preoccupied with ongoing external wars, the Armada sends subsidiary companies to occupy corners of the galaxy it pays little attention to.
 
 ### Subsidiary Companies
-The Armada employs highly autonomous military subsidiary-companies to financially tie itself to the rest of the galaxy, and to expand and occupy its domain. Each company acts on different principles with different forms of command, but all of them belong to the Armadan premier galactic power.
-![Armada](https://github.com/user-attachments/assets/0a72c45b-841d-46d3-a489-cca633173630)
+_The Armada employs highly autonomous military subsidiary-companies to financially tie itself to the rest of the galaxy, and to expand and occupy its domain. Each company acts on different principles with different forms of command, but all of them belong to the Armadan premier galactic power._
+<br/>![Armada](https://github.com/user-attachments/assets/0a72c45b-841d-46d3-a489-cca633173630)
 
 #### Ronaj Incorporated
 <img src="https://github.com/user-attachments/assets/369ad41d-04ac-4eba-8fcc-f771c61fad5b" width="200" height="130"/><br/>
