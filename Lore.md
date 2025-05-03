@@ -77,3 +77,16 @@ The colonization of the Rogue Sector by the NGC is ongoing, and amongst the fore
 * Fuscian 36th & 37th Administrations
 * Arialial Holy State
 <br/>![NGC Banner](https://github.com/user-attachments/assets/af0b6d06-7ad3-44c6-9241-45efa28d6eb1)
+
+***
+
+## Rogue Sector (RS)
+**Government :** Syndicalized Coalition of Independent Stations<br/>
+**Capital :** None<br/>
+**Official Language :** None<br/>
+**Market :** Minerals & Weapons<br/>
+A powerful collective of organizations located in Rogue Space, the Rogue Sector encompasses the region and in practice acts an independent political entity that taxes void station-settled populi beneath it. The Rogue Sector employs volunteers, mercenaries and more with an unparalleled degree of economic freedom between its inner components. It possesses a bureaucratic system and private standing armies emphasized for brutality are used to keep its systems under control.
+
+In order to protect its assets, the Rogue Sector continues to extract all mineral wealth of the region and collect it, cracking what few planets and moons are present to mask rogue space as inherently worthless for colonization. However this has not stopped the now-ongoing guerilla conflicts from happening between Rogue Sector companies, independents, and NGC convoys.
+<br/>![New Rogue Banner v2](https://github.com/user-attachments/assets/c329844d-7b23-4d08-a2c8-defb0209ba0a)
+
