@@ -1,5 +1,4 @@
 # General
-* More Player Freedom
 * Revised Roles
 * Custom Lore
 * Custom Ships
