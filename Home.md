@@ -14,7 +14,7 @@ A Space Station 14 server with a MRP ruleset.
 * **Wastejoin(s):** Shitter(s)/Griefer(s)/Undesirable Person(s)
 
 ## What is Null Sector about?
-Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and self-antagonism. In other words: we have standards.
+Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and self-antagonism. We have standards applied to admin and player alike, and emphasize minimal admin intervention and acceptable admin moderation.
 
 ## What makes it free?
 Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Player ships are allowed to justly defend themselves with lethal weapons, and antagonists aren't micro-managed.
