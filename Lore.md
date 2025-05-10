@@ -1,5 +1,5 @@
 # The Galaxy At Large
-The galaxy is ruled by larger powers than the petty organizations of the Null Sector, all of whom bear little no interest. These powers hold the immense influence needed to facilitate a permanently ongoing conflict called the "Eternal War".
+The galaxy is ruled by larger powers than the petty organizations of the Null Sector, all of whom bear little to no interest in the affairs of the lesser states. These powers hold the immense influence needed to facilitate a permanently ongoing conflict called the "Eternal War".
 <br/><img src="https://github.com/user-attachments/assets/646bce1f-8e8f-40b7-9cce-b2216ef4532a" width="500" height="500"/>
 
 # Second & Third Sectors
