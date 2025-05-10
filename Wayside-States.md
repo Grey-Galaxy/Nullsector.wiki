@@ -7,12 +7,12 @@ _Major entities that are not relevant to the ongoings of the Null Sector, but ar
 **Official Languages :** Galactic Common, Comm-Nac<br/>
 **Market :** Agricultural & Weapons<br/>
 
-AAC (Past)
+### AAC (Past)
 Initially established as a joint-collaborative project between the Armada and the (at the time) residing capital systems of Sectors 2 and 3, the Mezzer’s Congress (formally AAC for Armadan-Altmezoniakh Congress) was created to act as a client state to serve Armadan interests in the region with the relief of bureaucratic oversight.
 
 However its status as a highly unstable puppet state led to an exponential resentment between its systems that ended with the dismantlement of the federation. Armadan intervention came swiftly, plunging the region into yet another existential war that served as the framework for the founding of the New Galactic Congress (NGC).
 
-NGC (Current)
+### NGC (Current)
 An eclectic political confederation of sovereign planetary states united for purposes of common action to twofold- against the threat of Armadan military occupation, and for mutual financial gain through expansion into the politically unoccupied galaxy’s edge.
 
 From grand corporations to criminal syndicates and more, the NGC’s constituents cooperate alongside a (albeit weak) central government. Systems under the NGC greatly vary in quality of life and wealth; whilst one planet may be a totalitarian nightmare, another one system away may pursue elective processes. The motivations of the individual systems in the NGC are forwarded by material rewards reaped from expansions into Rogue Space.
