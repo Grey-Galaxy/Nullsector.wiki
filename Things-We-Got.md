@@ -2,7 +2,9 @@
 * Revised Roles
 * Custom Lore
 * Custom Ships
-* Ship AI's
+* Custom Textures
+* Ship AIs
+* Expedition Payouts & Improved on Bounty Implementations
 
 # Combat
 * Ship Guns, Missiles, Lasers
@@ -19,5 +21,6 @@
 # Extra Admin Tools
 * Time Transfer Tool
 * GetTileCount Command
+* Bank and Checkbalance Commands
 
 
