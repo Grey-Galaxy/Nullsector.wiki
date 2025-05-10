@@ -4,7 +4,8 @@
 * Custom Ships
 * Custom Textures
 * Ship AIs
-* Expedition Payouts & Improved on Bounty Implementations
+* Expedition Payouts
+* Improved Bounty Implementations
 
 # Combat
 * Ship Guns, Missiles, Lasers
