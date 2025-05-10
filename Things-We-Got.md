@@ -2,7 +2,7 @@
 * Revised Roles
 * Custom Lore
 * Custom Ships
-* Custom Textures
+* New General Textures
 * Ship AIs
 * Expedition Payouts
 * Improved Bounty Implementations
