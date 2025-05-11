@@ -4,6 +4,8 @@
 ### Contractor
 Acts the same as the contractor in Frontier; goal is to just make money, join other crews, explore or anything, really.
 
+***
+
 ## Lark Station
 ### Sector Coordinator
 Coordinates and pays Lark Station staff; works together with Mercenary Coordinator. Can raise local Security guards as Militia.
