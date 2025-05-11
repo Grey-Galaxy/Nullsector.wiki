@@ -4,6 +4,10 @@
 ### Contractor
 Acts the same as the contractor in Frontier; goal is to just make money, join other crews, explore or anything, really.
 
+### Pilot
+Acts the same as the pilot in Frontier; be the dedicated pilot. Ship collisions are a thing, so *some* actual skill is needed.
+
+
 ***
 
 ## Lark Station
