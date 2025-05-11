@@ -16,11 +16,11 @@ A Space Station 14 server with a MRP ruleset.
 ## What is Null Sector about?
 Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and self-antagonism. We have standards applied to admin and player alike, and emphasize minimal admin intervention and acceptable admin moderation.
 
+### What's the Lore like?
+The [[Lore]] here is extensive and separates from traditional SS13/14 lore. However, Nanotrasen and Syndicate references that one would other servers are described as components that happen _elsewhere_ in the galaxy. Our server is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
+
 ## What makes it free?
 Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Player ships are allowed to justly defend themselves with lethal weapons, and antagonists aren't micro-managed.
-
-## What is the lore about?
-The [[Lore]] here is extensive and separates from traditional SS13/14 lore. However, Nanotrasen and Syndicate references that one would other servers are described as components that happen _elsewhere_ in the galaxy. Our server is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
 
 ## What is new or unique here?
 Theres quite a bit; highly recommend that you check out the [[Things We Got]].
