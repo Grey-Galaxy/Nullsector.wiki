@@ -1,16 +1,24 @@
 # Common Roles
+
+## General Roles
+### Contractor
+Acts the same as the contractor in Frontier; goal is to just make money, join other crews, explore or anything, really.
+
 ## Lark Station
 ### Sector Coordinator
 Coordinates and pays Lark Station staff; works together with Mercenary Coordinator. Can raise local Security guards as Militia.
 
 ### Militiaman
-Security guard for Lark Station, and generally aims to keep everyone in the Null Sector relatively safe.
+Security guard for Lark Station, and generally aims to keep everyone in the Null Sector relatively safe. Directly answers do the Sector Coordinator, but can just as easily quit.
 
 ### Private Eye
 Part of Lark Station’s security force, the Private Eye is not bound to guard the station nor any of the others. Their job is to support the Militiamen and Sector Coordinator.	
 
-### Prisoner
-Served a previous sentence and is to get a fresh start. Mostly a RP-centric role instead of one that’s intended for prison breaks.
+### Prisoner (may be reworked)
+Served a previous sentence and is to get a fresh start. Mostly a RP-centric role instead of one that’s intended for prison breaks. Not good to pick unless there is security or command staff present.
+
+### Valet
+Acts the same as the contractor in Frontier; goal is to help others, move ships about, and to introduce new folks to the station all whilst being paid by the Sector Coordinator to do it.
 
 ***
 
