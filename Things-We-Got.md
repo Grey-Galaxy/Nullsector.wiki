@@ -10,7 +10,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Ship AIs
 * Expedition Payouts
 * Improved Bounty Implementations
-* Ship Collisions
+* Ship / Grid Collision Damage
 
 # Combat
 * Ship Guns, Missiles, Lasers
