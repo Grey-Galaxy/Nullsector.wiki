@@ -1,8 +1,12 @@
+# Foreword
+By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing) are extensive, and there is always more planned. 
+
 # General
+* _Proper_ MRP Ruleset (See [[Rules]])
 * Revised Roles
 * Custom Lore
 * Custom Ships
-* New General Textures
+* New Textures
 * Ship AIs
 * Expedition Payouts
 * Improved Bounty Implementations
