@@ -21,7 +21,7 @@ Player freedom within the _bounds of reason_. To be a fun and more relaxed exper
 The [[Lore]] here is extensive and separates from traditional SS13/14 lore. However, Nanotrasen and Syndicate references that one would other servers are described as components that happen _elsewhere_ in the galaxy. Our server is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
 
 ## What makes it free?
-Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Player ships are allowed to justly defend themselves with lethal weapons, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).
+Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).
 
 ## What is new or unique here?
 Theres quite a bit; highly recommend that you check out the [[Things We Got]].
