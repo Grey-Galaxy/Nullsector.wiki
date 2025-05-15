@@ -15,7 +15,9 @@ A Space Station 14 server with a MRP ruleset.
 * **Wastejoin(s):** Shitter(s)/Griefer(s)/Undesirable Person(s)
 
 ## What is Null Sector about?
-Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and egregious self-antagonism. We have standards applied to admin and player alike, and emphasize minimal admin intervention and acceptable admin moderation. Overall focus is to improve all aspects of the game _alongside_ ship combat as opposed to strictly focusing on ship combat itself. In other words, its a mixed-focus and not strictly just ship combat; science, salvage, mining and etc. are the general priorities.
+Player freedom within the _bounds of reason_. To be a fun and more relaxed experienced than some of the strict servers, but moderated just enough to prevent griefing and egregious self-antagonism. We have standards applied to admin and player alike, and emphasize minimal admin intervention and acceptable admin moderation.
+
+Overall focus is to improve all aspects of the game _alongside_ ship combat as opposed to strictly focusing on ship combat itself. In other words, its a mixed-focus and not strictly just ship combat; science, salvage, mining and etc. are the general priorities. Rounds are six (6) hours long, but nobody is obligated to stay the full duration. (See Roleplay Guide for Details)
 
 ### What's the Lore?
 The [[Lore]] here is extensive and separates from traditional SS13/14 lore. However, Nanotrasen and Syndicate references that one would other servers are described as components that happen _elsewhere_ in the galaxy. Our server is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
