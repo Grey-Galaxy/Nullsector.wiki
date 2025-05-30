@@ -6,7 +6,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Revised Roles
 * Custom Lore
 * Custom Ships
-* New Textures
+* Custom Textures
 * Ship AIs
 * Expedition Payouts
 * Improved Bounty Implementations
@@ -18,11 +18,12 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Hostile AI Ship Ghost Role
 
 # Misc Fun
-* Cassettes
-* Fentanyl
 * Surgery
-* Nice Music & Art
+* Cassette Tapes (salvage)
+* Gilded pAI's
 * The Nullith
+* Nice Music & Art
+* Fentanyl
 
 # Extra Admin Tools
 * Time Transfer Tool
