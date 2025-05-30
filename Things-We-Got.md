@@ -19,7 +19,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 
 # Misc Fun
 * Surgery
-* Cassette Tapes (salvage, use headphones)
+* Cassette Tapes
 * Gilded pAI's
 * The Nullith
 * Nice Music & Art
