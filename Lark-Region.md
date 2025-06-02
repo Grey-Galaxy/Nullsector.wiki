@@ -1,4 +1,4 @@
-<br/><img src="https://github.com/user-attachments/assets/00b8c55c-aa0a-483a-b7ce-8af66ecc312a" width="200" height="200"/><br/>
+<br/><img src="https://github.com/user-attachments/assets/35c31283-390b-425d-bd97-2cb4acb8f191" width="220" height="220"/><br/>
 _^ You Are Here ^_<br/>
 **Government :** None<br/>
 **Capital :** Lark Station <br/>
