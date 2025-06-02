@@ -18,3 +18,10 @@ _The Armada employs highly autonomous military subsidiary-companies to financial
 
 # ANZAC
 <img src="https://github.com/user-attachments/assets/300ecb46-4380-4a6b-bc8f-4fdc90e92a6c" width="200" height="130"/><br/>
+
+## Objectives
+
+# Blazing Thorns
+<img src="https://github.com/user-attachments/assets/ab1f6864-4e63-4c4c-99ba-3748d0ddcefc" width="200" height="130"/><br/>
+
+## Objectives
