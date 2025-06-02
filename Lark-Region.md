@@ -9,3 +9,6 @@ _^ You Are Here ^_<br/>
 
 # Lark Station
 A slow-moving station that serves as the main hub for the inhabitants of the Null Sector. As living spaces in the Null are far away, often tucked within carved-out asteroids and wreckages, Lark holds very little living space, only enough for a skeleton-crew and a small security force.
+
+# Kemak Station
+A dedicated medical station established by an Armadan Subsidiary group sympathetic to the non-Armadan peoples of the Null Sector.
