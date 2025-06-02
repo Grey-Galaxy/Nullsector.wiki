@@ -9,19 +9,10 @@ The galaxy is ruled by larger powers than the petty organizations of the Null Se
 Tucked into its galactic north-west corner, Sector 2 continues to remain embroiled in its own inward turmoil. Sector 3 has been predisposed with itself for much of its history, as it was and remains the battle grounds of between larger galactic powers that be. Authoritative planetary states dot many systems there as proxy states of the galactic premiers.
 
 # Rogue Sector
-A “mostly uninhabited” lawless region of space bordering Sectors 2 & 3. The Rogue safeguards groups of free-acting agents in the galaxy whom use the region’s lack of developed systems as places of retreat and zones of unregulated expansion; often at the dismay of its neighbors. Due to resting on the edge of the galaxy, the systems present in the region are old and generally uninhabitable with very few exceptions. Rogue Space is under the protection of the Rogue Sector organization(s).
+A “mostly uninhabited” lawless region of space bordering Sectors 2 & 3. The Rogue safeguards groups of free-acting agents in the galaxy whom use the region’s lack of developed systems as places of retreat and zones of unregulated expansion; often at the dismay of its neighbors. Due to resting on the edge of the galaxy, the systems present in the region are old and generally uninhabitable with very few exceptions. Rogue Space is under the protection of the Rogue Sector organization(s), and the [[Rogue Sector Relay]] is the most equivocal authority to the Rogue and Null Sectors.
 
 # Null Sector (the setting)
-A vast expanse of space infamously known as an empty and poor region of space that's actively scrapped of all its worth. Bordering the Armada to its Galactic-East, the wild frontier of the null sector is untamed, leaving mercenary and private security firms to act as Militia when Armadan Subsidiary crews investigate with malintent. The Null Sector has no government, and order is kept through economic incentives. Above all else, all Null Sector organizations fight for their own freedoms, commonly united in efforts against Armadan scout ships in lieu of the greatest, _uncompromising_ threat.
-<br/><img src="https://github.com/user-attachments/assets/2f2c81af-658c-4e95-b1e0-4455dab11594" width="200" height="200"/><br/>
-_^ You Are Here ^_<br/>
-**Government :** None<br/>
-**Capital :** Lark Station <br/>
-**Official Language :** None<br/>
-**Market :** Wildly Varies<br/>
-**Military :** Small Militia (Varies)<br/>
-
-<br/>![Null Banner](https://github.com/user-attachments/assets/e718c18c-3441-4d24-abd6-c79acb0eb74b)
+A vast expanse of space infamously known as an empty and poor region of space that's actively scrapped of all its worth. Bordering the Armada to its Galactic-East, the wild frontier of the null sector is untamed, leaving mercenary and private security firms to act as Militia when Armadan Subsidiary crews investigate with malintent. The Null Sector has no government, and order is kept through economic incentives. Above all else, all Null Sector organizations fight for their own freedoms, commonly united in efforts against Armadan scout ships in lieu of the greatest, _uncompromising_ threat. This server takes place in the [[Lark Region]] of Null Sector space.
 
 ***
 
