@@ -1,4 +1,4 @@
-# Note
+# Foreword
 Our server's lore is extensive, and separates from traditional SS13/14 lore. Nanotrasen and Syndicate references that one would find in other servers are described as components that happen _elsewhere_ in the galaxy. The Null Sector is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
 
 # The Galaxy At Large
