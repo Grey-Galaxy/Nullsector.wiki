@@ -1,3 +1,6 @@
+# Note
+Our server's lore is extensive, and separates from traditional SS13/14 lore. Nanotrasen and Syndicate references that one would find in other servers are described as components that happen _elsewhere_ in the galaxy. The Null Sector is set in the _middle of nowhere_ far away from everything else, and thus the presence of old Space Station lore is _minimal_.
+
 # The Galaxy At Large
 The galaxy is ruled by larger powers than the petty organizations of the Null Sector, all of whom bear little to no interest in the affairs of the lesser states. These powers hold the immense influence needed to facilitate a permanently ongoing conflict called the "Eternal War".
 <br/><img src="https://github.com/user-attachments/assets/646bce1f-8e8f-40b7-9cce-b2216ef4532a" width="500" height="500"/>
