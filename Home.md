@@ -8,7 +8,7 @@ A Space Station 14 server with a MRP ruleset.
 * **IP:** 88.97.251.110:21003
 * **Our Discord:** [7923bBkYPb](https://discord.gg/7923bBkYPb)
 * Additional documentation [here](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing).
-* Support [Our Host](https://www.patreon.com/SingularityNetwork)
+* [Our Host](https://www.patreon.com/SingularityNetwork) : Singularity Network
 
 ### Common Terminology
 * **Null Sector:** NS
