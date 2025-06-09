@@ -20,7 +20,7 @@ The underlying motif of Null Sector is "player freedom within the _bounds of rea
 
 Our standards apply to owner, admins, and players alike, and emphasize minimal admin intervention and acceptable admin moderation, preventing egregious admin meme-rounds. Our overall focus is to improve all aspects of the game _alongside_ ship combat as opposed to strictly focusing on ship combat itself. In other words, its a mixed-focus and not strictly just ship combat; science, salvage, mining and etc. are the general priorities.
 
-Rounds are six (6) hours long, but nobody is obligated to stay the full duration. (See Roleplay Guide for Details) Null Sector is managed like a D&D campaign, evoking a similar paradigm without the limitations of tabletop.
+Rounds are six (6) hours long, but nobody is obligated to stay the full duration. Null Sector is managed like a D&D campaign, evoking a similar paradigm without the limitations of tabletop. (See Roleplay Guide for Details)
 
 ## What makes it free?
 Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).
