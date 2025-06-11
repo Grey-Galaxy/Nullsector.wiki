@@ -44,3 +44,7 @@ Does expeditions which sends payout to Mercenary Coordinator; Expeditions pay ab
 ## Misc
 ### Automated Defense System
 Spawns when there is a Mercenary Coordinator, and a high enough player count. Acts as a generally hostile encounter.
+
+# Admin Roles
+### Rogue Representative
+Represent the highest authority of the Rogue Sector's lower rungs of command. These representatives oversee all organizations in either region, keeping them in check and reporting to a Rogue Envoy. This role plays effectively to Null Sector as Central Command is to regular SS14.
