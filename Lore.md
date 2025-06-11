@@ -37,3 +37,5 @@ The antagonists of the Null Sector are the [[Subsidiary Companies]] that the Arm
 
 # The Wayside
 See [[Wayside States]] for additional lore about the galactic powers beyond the Null Sector.
+
+There are additional [[Stories]] that arise here and there.
