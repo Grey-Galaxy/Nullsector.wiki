@@ -1,0 +1,68 @@
+# Template Format
+All organizations' headers are their names. Copy and paste the format & fill. Descriptions may include a hiring policy, basic general tenets, areas of expertise, and general services offered. For those making new organizations, providing iconography is optional, but is very useful.
+
+**# Title**<br/>
+**Name**: -<br/>
+**Affiliations**: NGC / Rogue<br/>
+**Creator**: -<br/>
+**Description**: <br/>
+-<br/>
+**Iconography**:<br/>
+-<br/>
+
+***
+
+# Admin Companies
+Companies not intended to be played by anyone but admins & approved persons for the sake of events. These include direct representations of the NGC Central Government, and Rogue Sector leadership.
+
+## Nanotrasen
+**Allegiance**: NGC<br/>
+**Creator**: -<br/>
+**Description**:<br/>
+An extension of the New Galactic Congress, and a major driving force behind the products and equipment that fund NGC constituents’ expansions into rogue space. This is an official NGC Organization, though in the Null Sector Nanotrasen agents are simply passing by from their distant home.
+<br/>Iconography:<br/>
+A white 'N' on a blue background.
+
+## Syndicate
+**Allegiance**: Rogue<br/>
+**Creator**: -<br/>
+**Description**: <br/>
+A division of the rogue sector command’s forces intended to conduct disruptive operations against the NGC, far behind rogue space lines. This is an official Rogue Sector group. In the Null Sector, the Syndicate is simply a distant traveler passing by.
+<br/>Iconography:<br/>
+A black 'S' on a blue background.
+
+***
+
+# Public Companies
+Companies by and for players with changes that have been verified and continue to persist.
+
+## Union J.
+**Allegiance**: NGC<br/>
+**Creator**: lukezurg22<br/>
+**Description**: <br/>
+A member of the New Galactic Congress, Union J is a group of hard working men and women who make and break things; contractually neutral but often favors the NGC and law enforcement affairs in practice.
+
+There is only one requirement to be an official member: A member’s name must start with or sound like “John”. All official members are given living stipends and benefits, whereas all other “non-members” are given the privilege to work for Union J., which has otherwise provided itself upon being an organization built on honest labor.
+
+**Iconography**:<br/>
+A brown, beige, crimson, pale and blue darkened striped banner. Alternatively, a brown background with a golden and elaborately drawn J. in the center.
+
+## Armadan Exiles
+**Affiliations**: NGC<br/>
+**Creator**: lukezurg22<br/>
+**Description**: <br/>
+A miscellaneous group of individuals whom have been forcibly displaced-by or exiled-from Armadan space. Few of these exiles may speak Comm-Nac, but most speak common. Regardless of each individuals origins, all of the exiles share a common hatred for military intervention and totalitarian authority. Their tenets are as follows, Avoid serving in any and all positions of leadership. Support any other, even at one's own expense. Money is no object. All members have a voice, so long as their message intends to prolong and protect the lives of others. Act on your own accord, wander freely, and take responsibility upon committing wrongdoing.
+
+**Iconography**:<br/>
+The Armadan Banner, with no Sector Indicators. Also works in an all-white + red secondary color variant.
+
+## Gas New Galactic
+**Affiliations**: NGC<br/>
+**Creator**: lukezurg22<br/>
+**Description**:<br/>
+The state of Gas New Galactic (GNG) was created by Roland Esau, brother of the former CEO of the SIC. Though at first a corporate entity, “Gas New Galactic Industries” corporation established a large mining colony on the border of rogue space that proved to be a riling success. The colonial surge to one of the last surviving plasma worlds in the rogue sector on the edge of space granted substantial sway in the New Galactic Congress’ space, leading to their official recognition as a sovereign entity. GNG itself does not hold elections, and is ruled by an elite class of executives. As their name and origins imply, the GNG’s most profound exports are that of plasma, tritium, and heavy tanker vessels. Their primary trade partners are other members of the NGC.
+
+**Iconography**:<br/>
+A white triple-bladed fan spanning the entire length of the banner out of view upon a pale bluish-green background.
+
+
