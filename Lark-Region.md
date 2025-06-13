@@ -7,7 +7,7 @@ _^ You Are Here ^_<br/>
 **Market :** Wildly Varies<br/>
 **Military :** Small Militia (Varies)<br/>
 
-The Lark Region has no dedicated central government established within itself. Instead, authority is extended by communally-pointed (Whitelisted) Mercenary and Sector Coordinator positions. These Coordinators answer only to their organizations, whom answer to Rogue Sector representatives that oversee the maintenance and upkeep of many regions in the Null and Rogue sectors.
+The Lark Region has no dedicated central government established within itself. Instead, authority is extended by communally-pointed (Whitelisted) Mercenary and Sector Coordinator positions. These Coordinators answer only to their organizations, whom answer to Rogue Sector representatives that oversee the maintenance and upkeep of many regions in the Null and Rogue sectors. Various [[Organizations]] from across the Null Sector and the Rogue enter the Lark Region on terms of business, and for official getaway retreats from the Rogue Sector with a few of these collectives local to the Lark Area itself.
 
 # Lark Station
 A slow-moving station that serves as the main hub for the inhabitants of the Null Sector. As living spaces in the Null are far away, often tucked within carved-out asteroids and wreckages, Lark holds very little living space, only enough for a skeleton-crew and a small security force.
