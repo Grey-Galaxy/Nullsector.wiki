@@ -3,7 +3,7 @@ All organizations' headers are their names. Copy and paste the format & fill. De
 
 **# Title**<br/>
 **Tag**: -<br/>
-**Affiliations**: NGC / Rogue<br/>
+**Affiliations**: NGC / Rogue / Null<br/>
 **Creator**: -<br/>
 **Description**: <br/>
 -<br/>
@@ -49,7 +49,7 @@ There is only one requirement to be an official member: A member’s name must s
 
 **Iconography**:<br/>
 A brown, beige, crimson, pale and blue darkened striped banner. Alternatively, a brown background with a golden and elaborately drawn J. in the center.
-![unionj](https://github.com/user-attachments/assets/be076402-25b3-452e-ae9f-5d73f4e38d51)
+<br/>![unionj](https://github.com/user-attachments/assets/be076402-25b3-452e-ae9f-5d73f4e38d51)
 
 ## Armadan Exiles
 **Tag**: AME<br/>
@@ -60,7 +60,7 @@ A miscellaneous group of individuals whom have been forcibly displaced-by or exi
 
 **Iconography**:<br/>
 The Armadan Banner, with no Sector Indicators. Also works in an all-white + red secondary color variant.
-![armadanexiles](https://github.com/user-attachments/assets/c8c27c41-377c-46fe-9e45-dfc012000759)
+<br/>![armadanexiles](https://github.com/user-attachments/assets/c8c27c41-377c-46fe-9e45-dfc012000759)
 
 ## Gas New Galactic
 **Tag**: GNG<br/>
@@ -71,6 +71,12 @@ The state of Gas New Galactic (GNG) was created by Roland Esau, brother of the f
 
 **Iconography**:<br/>
 A white triple-bladed fan spanning the entire length of the banner out of view upon a pale blue-green background.
-![gasnewgalactic](https://github.com/user-attachments/assets/2fc9393f-9c70-4104-9348-19474ad3a2c1)
+<br/>![gasnewgalactic](https://github.com/user-attachments/assets/2fc9393f-9c70-4104-9348-19474ad3a2c1)
 
-
+## Cerceakan Reaches
+**Tag**: C1R<br/>
+**Affiliations**: none<br/>
+**Creator**: lukezurg22<br/>
+**Description**:<br/>
+The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental body of Cerceakan within the Null Sector. Despite their grounded home territory, the C1R are not here to govern, but to extract and develop in the name of their homeworld. In return for research material, the C1R provide rudimentary throwaway research vessels to the Null's inhabitants.
+<br/>![image](https://github.com/user-attachments/assets/b1e50bea-a1b4-4956-ae5d-a03dc1e3ffe1)
