@@ -2,7 +2,7 @@
 All organizations' headers are their names. Copy and paste the format & fill. Descriptions may include a hiring policy, basic general tenets, areas of expertise, and general services offered. For those making new organizations, providing iconography is optional, but is very useful.
 
 **# Title**<br/>
-**Name**: -<br/>
+**Tag**: -<br/>
 **Affiliations**: NGC / Rogue<br/>
 **Creator**: -<br/>
 **Description**: <br/>
@@ -16,6 +16,7 @@ All organizations' headers are their names. Copy and paste the format & fill. De
 Companies not intended to be played by anyone but admins & approved persons for the sake of events. These include direct representations of the NGC Central Government, and Rogue Sector leadership.
 
 ## Nanotrasen
+**Tag**: NT<br/>
 **Allegiance**: NGC<br/>
 **Creator**: -<br/>
 **Description**:<br/>
@@ -24,7 +25,8 @@ An extension of the New Galactic Congress, and a major driving force behind the 
 A white 'N' on a blue background.
 
 ## Syndicate
-**Allegiance**: Rogue<br/>
+**Tag**: SYN<br/>
+**Affiliations**: Rogue<br/>
 **Creator**: -<br/>
 **Description**: <br/>
 A division of the rogue sector command’s forces intended to conduct disruptive operations against the NGC, far behind rogue space lines. This is an official Rogue Sector group. In the Null Sector, the Syndicate is simply a distant traveler passing by.
@@ -37,7 +39,8 @@ A black 'S' on a blue background.
 Companies by and for players with changes that have been verified and continue to persist.
 
 ## Union J.
-**Allegiance**: NGC<br/>
+**Tag**: UNJ<br/>
+**Affiliations**: NGC<br/>
 **Creator**: lukezurg22<br/>
 **Description**: <br/>
 A member of the New Galactic Congress, Union J is a group of hard working men and women who make and break things; contractually neutral but often favors the NGC and law enforcement affairs in practice.
@@ -48,6 +51,7 @@ There is only one requirement to be an official member: A member’s name must s
 A brown, beige, crimson, pale and blue darkened striped banner. Alternatively, a brown background with a golden and elaborately drawn J. in the center.
 
 ## Armadan Exiles
+**Tag**: AME<br/>
 **Affiliations**: NGC<br/>
 **Creator**: lukezurg22<br/>
 **Description**: <br/>
@@ -57,6 +61,7 @@ A miscellaneous group of individuals whom have been forcibly displaced-by or exi
 The Armadan Banner, with no Sector Indicators. Also works in an all-white + red secondary color variant.
 
 ## Gas New Galactic
+**Tag**: GNG<br/>
 **Affiliations**: NGC<br/>
 **Creator**: lukezurg22<br/>
 **Description**:<br/>
