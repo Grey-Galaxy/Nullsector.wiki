@@ -49,6 +49,7 @@ There is only one requirement to be an official member: A member’s name must s
 
 **Iconography**:<br/>
 A brown, beige, crimson, pale and blue darkened striped banner. Alternatively, a brown background with a golden and elaborately drawn J. in the center.
+![unionj](https://github.com/user-attachments/assets/be076402-25b3-452e-ae9f-5d73f4e38d51)
 
 ## Armadan Exiles
 **Tag**: AME<br/>
@@ -59,6 +60,7 @@ A miscellaneous group of individuals whom have been forcibly displaced-by or exi
 
 **Iconography**:<br/>
 The Armadan Banner, with no Sector Indicators. Also works in an all-white + red secondary color variant.
+![armadanexiles](https://github.com/user-attachments/assets/c8c27c41-377c-46fe-9e45-dfc012000759)
 
 ## Gas New Galactic
 **Tag**: GNG<br/>
@@ -68,6 +70,7 @@ The Armadan Banner, with no Sector Indicators. Also works in an all-white + red 
 The state of Gas New Galactic (GNG) was created by Roland Esau, brother of the former CEO of the SIC. Though at first a corporate entity, “Gas New Galactic Industries” corporation established a large mining colony on the border of rogue space that proved to be a riling success. The colonial surge to one of the last surviving plasma worlds in the rogue sector on the edge of space granted substantial sway in the New Galactic Congress’ space, leading to their official recognition as a sovereign entity. GNG itself does not hold elections, and is ruled by an elite class of executives. As their name and origins imply, the GNG’s most profound exports are that of plasma, tritium, and heavy tanker vessels. Their primary trade partners are other members of the NGC.
 
 **Iconography**:<br/>
-A white triple-bladed fan spanning the entire length of the banner out of view upon a pale bluish-green background.
+A white triple-bladed fan spanning the entire length of the banner out of view upon a pale blue-green background.
+![gasnewgalactic](https://github.com/user-attachments/assets/2fc9393f-9c70-4104-9348-19474ad3a2c1)
 
 
