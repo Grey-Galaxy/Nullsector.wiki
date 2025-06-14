@@ -79,6 +79,9 @@ A white triple-bladed fan spanning the entire length of the banner out of view u
 **Creator**: lukezurg22<br/>
 **Description**:<br/>
 The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental body of Cerceakan within the Null Sector. Despite their grounded home territory, the C1R are not here to govern, but to extract and develop in the name of their homeworld. In return for research material, the C1R provide rudimentary throwaway research vessels to the Null's inhabitants.
+
+<br/>**Iconography**:<br/>
+An aggressive computer-rendered view of a reactor core, believed to be an eye of Circi, god of robotics.
 <br/>![image](https://github.com/user-attachments/assets/b1e50bea-a1b4-4956-ae5d-a03dc1e3ffe1)
 
 # Ursidine Collective<br/>
@@ -87,6 +90,7 @@ The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental b
 **Creator**: Bluespace-Storm (Bear)<br/>
 **Description**: <br/>
 A collective based on a distant remote zone of space, the enigmatic Ursidine Collective are a race of Dwarvish clones. The Ursidine Collective's Exploration (UCE) branch of their Ethno-State seeks new frontiers away from their homeworld, sending vessels ships to all corners of the Null. Most aligned to the Dwarvish species of the galaxy, the UCE is conducting outreach in the Lark Region.
+
 <br/>**Iconography**:<br/>
 A horizontal banner with a white top and dark-orange bottom. A black circle rests on the center with abstract dark-orange and black calligraphic iconography within the circle.
 <br/>![image](https://github.com/user-attachments/assets/2674adcf-6445-4536-bf9d-b6a84eed8d37)
