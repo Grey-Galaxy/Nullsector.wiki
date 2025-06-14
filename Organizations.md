@@ -60,7 +60,7 @@ A miscellaneous group of individuals whom have been forcibly displaced-by or exi
 
 **Iconography**:<br/>
 The Armadan Banner, with no Sector Indicators. Also works in an all-white + red secondary color variant.
-<br/>![armadanexiles](https://github.com/user-attachments/assets/c8c27c41-377c-46fe-9e45-dfc012000759)
+<br/>![image](https://github.com/user-attachments/assets/01e6736e-abfe-451d-9072-a7a26d293763)
 
 ## Gas New Galactic
 **Tag**: GNG<br/>
@@ -89,5 +89,6 @@ The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental b
 A collective based on a distant remote zone of space, the enigmatic Ursidine Collective are a race of Dwarvish clones. The Ursidine Collective's Exploration (UCE) branch of their Ethno-State seeks new frontiers away from their homeworld, sending vessels ships to all corners of the Null. Most aligned to the Dwarvish species of the galaxy, the UCE is conducting outreach in the Lark Region.
 <br/>**Iconography**:<br/>
 A horizontal banner with a white top and dark-orange bottom. A black circle rests on the center with abstract dark-orange and black calligraphic iconography within the circle.
-<br/>![image](https://github.com/user-attachments/assets/97804a10-78ab-4ee4-9de9-df9468ef7752)
+<br/>![image](https://github.com/user-attachments/assets/2674adcf-6445-4536-bf9d-b6a84eed8d37)
+
 
