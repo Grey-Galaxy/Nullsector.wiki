@@ -84,7 +84,7 @@ The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental b
 An aggressive computer-rendered view of a reactor core, believed to be an eye of Circi, god of robotics.
 <br/>![image](https://github.com/user-attachments/assets/b1e50bea-a1b4-4956-ae5d-a03dc1e3ffe1)
 
-# Ursidine Collective<br/>
+## Ursidine Collective<br/>
 **Tag**: UCE<br/>
 **Affiliations**: Null<br/>
 **Creator**: Bluespace-Storm (Bear)<br/>
