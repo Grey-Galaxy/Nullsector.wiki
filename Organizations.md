@@ -92,7 +92,6 @@ An aggressive computer-rendered view of a reactor core, believed to be an eye of
 A collective based on a distant remote zone of space, the enigmatic Ursidine Collective are a race of Dwarvish clones. The Ursidine Collective's Exploration (UCE) branch of their Ethno-State seeks new frontiers away from their homeworld, sending vessels ships to all corners of the Null. Most aligned to the Dwarvish species of the galaxy, the UCE is conducting outreach in the Lark Region.
 
 <br/>**Iconography**:<br/>
-A horizontal banner with a white top and dark-orange bottom. A black circle rests on the center with abstract dark-orange and black calligraphic iconography within the circle.
-<br/>![image](https://github.com/user-attachments/assets/2674adcf-6445-4536-bf9d-b6a84eed8d37)
-
+A horizontal banner with a white top and light-purple bottom. A black circle rests on the center with abstract light-purple and black calligraphic iconography within the circle.
+<br/>![image](https://github.com/user-attachments/assets/0f6833df-c9f4-4403-bfbb-a817ebf121c5)
 
