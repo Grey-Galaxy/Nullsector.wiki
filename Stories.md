@@ -4,3 +4,11 @@ Amidst their hostile engagement, Lieutenant Stottylmeier in a moment of desperat
 <br/>[?]<br/>
 
 ***
+
+# 90.4 FM "The Brig"
+- 90.4 FM "The Brig" is founded on Ovarbo as a radio station in the Ovarbi High-rises. It is there that Roland Buckley, the host, alongside his assistant and friend Bob, meet a sleuth of guest stars such as Paaviinak-Einem, Robert Goldand, and more all whilst playing Shanties. The Ovarbi Society of Get Rich Quick(TM) sponsor 90.4 FM.
+- A coronal mass ejection leads to the station's surge in popularity, prompting Roland to venture out and spread the brand
+- Roland Buckley arrives to the Null Sector in a small portable outpost with a few guest stars also travelling to the Null. However, only one inhabitant of the sector called in to request any music.
+<br/>[?]<br/>
+
+***
