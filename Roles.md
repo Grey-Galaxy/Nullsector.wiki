@@ -37,6 +37,13 @@ Does expeditions which sends payout to Mercenary Coordinator; Expeditions pay ab
 
 ***
 
+## Kemak Station
+### Director of Care
+Known as the "D.o.C.", the Director of Care is the Chief Medical Officer of Kemak Station in charge of both paying the medical staff present, and ensuring that all inhabitants of the Lark Region are safe and sound. **They are under oath not to instigate hostilities under any circumstances, in return for clemencies otherwise not available to others.**
+
+***
+
+
 # Antagonist Roles
 ## Armadan
 -work in progress-
