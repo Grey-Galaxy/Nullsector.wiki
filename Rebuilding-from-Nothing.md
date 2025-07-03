@@ -1,5 +1,5 @@
 ## Chapter 1 - A Lark in The Night
-Jordan Douglas, Bloo Johnson, Samson Barlowe, Isaac Shepherd, Zodarion Sphidros, Dante Sawdust, and Eresus Gertschi awake on the remains of Lark Station following a sudden and violent attack, which was only later discovered to be Armadan. Initially without air, water, nor food, the skeleton crew scrounged and scrapped what remains of Lark.  Eresus Gertschi, heroically sacrificed himself to the irradiated engineering bay to get power to Lark Station, but was unable to be revived. Glancing at a map, Jordan Douglas called upon the rest of the crew to see that the station was fractured and totaled. Zodarion Sphidros made a bow, hoping to get a leg-up on any dangerous things that lurk in the shadows.
+Mary Rose, Jordan Douglas, Bloo Johnson, Samson Barlowe, Isaac Shepherd, Zodarion Sphidros, Dante Sawdust, and Eresus Gertschi awake on the remains of Lark Station following a sudden and violent attack, which was only later discovered to be Armadan. Initially without air, water, nor food, the skeleton crew scrounged and scrapped what remains of Lark.  Eresus Gertschi, heroically sacrificed himself to the irradiated engineering bay to get power to Lark Station, but was unable to be revived. Glancing at a map, Jordan Douglas called upon the rest of the crew to see that the station was fractured and totaled. Zodarion Sphidros made a bow, hoping to get a leg-up on any dangerous things that lurk in the shadows.
 
 {The crew find Wanted Posters, "Dead or Alive" everywhere}
 ![image](https://github.com/user-attachments/assets/ddbe2d3b-2cd6-44f2-8102-23e123cac374)
@@ -59,3 +59,13 @@ Zodarion Sphidros:
 Isaac Shepherd:
 | +1 emergency-access card |
 | ---------------------------- |
+
+# Players
+**jordanaccount** as Jordan Douglas
+**ruzter7319** as Mary Rose
+**fune1** as Bloo Johnson
+**Samson** Barlowe
+**Malk** as Isaac Shepherd
+**karallie** as Zodarion Sphidros
+**thegoose** as Dante Sawdust
+**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"
