@@ -1,7 +1,7 @@
 ## Chapter 1 - A Lark in The Night
 Mary Rose, Jordan Douglas, Bloo Johnson, Samson Barlowe, Isaac Shepherd, Zodarion Sphidros, Dante Sawdust, and Eresus Gertschi awake on the remains of Lark Station following a sudden and violent attack, which was only later discovered to be Armadan. Initially without air, water, nor food, the skeleton crew scrounged and scrapped what remains of Lark.  Eresus Gertschi, heroically sacrificed himself to the irradiated engineering bay to get power to Lark Station, but was unable to be revived. Glancing at a map, Jordan Douglas called upon the rest of the crew to see that the station was fractured and totaled. Zodarion Sphidros made a bow, hoping to get a leg-up on any dangerous things that lurk in the shadows.
 
-{The crew find Wanted Posters, "Dead or Alive" everywhere}
+{The crew found Wanted Posters, "Dead or Alive" everywhere}
 ![image](https://github.com/user-attachments/assets/ddbe2d3b-2cd6-44f2-8102-23e123cac374)
 
 _{The crew found a receipt from "Billy's Catering Services".}_
@@ -17,7 +17,7 @@ Make sure to take out the communications line on our way out,
 -OperativeJJJ
 ```
 
-_{The crew find a different note with the following:}_
+_{The crew found a different note written in a foreign script:}_
 
 ```
 At Vevanak Rov'iin Lerock,
