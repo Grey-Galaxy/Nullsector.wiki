@@ -65,7 +65,7 @@ Isaac Shepherd:
 **jordanaccount** as Jordan Douglas<br/>
 **ruzter7319** as Mary Rose<br/>
 **fune1** as Bloo Johnson<br/>
-**Samson** Barlowe<br/>
+**Phaeton_Nocturne** as Samson Barlowe<br/>
 **Malk** as Isaac Shepherd<br/>
 **karallie** as Zodarion Sphidros<br/>
 **thegoose** as Dante Sawdust<br/>
