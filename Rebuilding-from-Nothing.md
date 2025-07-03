@@ -30,9 +30,6 @@ Lo y'iin zan na Hedat Zanak.
 
 Getting things back in order, they knew supplies would not last forever. Without many other options, they agreed to get a communications console working. During this time, the crew find a friendly _barrier_, the wreckage parasite, which seemingly posed no threat to the crew.
 
-| +1 friendly barrier (pet) |
-| ---------------------------- |
-
 After sending an emergency distress signal into space, the crew could do very little but wait to see what responds. Surely enough, amongst everyone who received it, the Rogue Central Relay picked up the signal and sent one Tenzent Ronaj to oversee the initial inspection of the station. Warning that in order to inspect it, the crew needed to use provided relays to warp away the debris around the station, and to remove **all** of the parasites. Removing the wreckage and cleaning the station up, the crew watch in horror as the unwitting envoy is thrashed-about from pressure differentials in the station. Slowly rising to their feet, everyone grows silent as the friendly barrier they had with them ran out to greet the envoy. Dante Sawdust chased after it, sprinting away as the crew successfully (8 vs 3) convince the envoy they they ""killed it"", but secretly kept it hidden in a bags.
 
 It was evident that the Armada launched a very small yet precise strike on Lark Station, an unwittingly tiny and insignificant station on the rogue. A report written by the crew confirmed as much, and suspicious goings-on were afoot. An emergency repair crew was called to the Lark Station, as repair efforts have begun to go underway. Just as envoy thanked the crew for their bravery, the crew realize all the medals have vanished, and a suspiciously medal-box-shaped Isaac Shepherd stood by; clearly they were just misplaced.
