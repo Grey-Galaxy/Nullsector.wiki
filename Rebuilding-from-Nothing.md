@@ -25,8 +25,9 @@ Shanak nah Lark Niatak. At'iinia an Cha'em.
 Lo y'iin zan na'Armada.
 Lo y'iin zan na Sherai Etinak.
 Lo y'iin zan na Hedat Zanak.
-{Followed by the Armadan Banner}
+{Followed by the following image:}
 ```
+![niecronian_armada](https://github.com/user-attachments/assets/9ba81804-f494-4f56-a020-8c41ab0a7fc4)
 
 Getting things back in order, they knew supplies would not last forever. Without many other options, they agreed to get a communications console working. During this time, the crew find a friendly _barrier_, the wreckage parasite, which seemingly posed no threat to the crew.
 
