@@ -1,7 +1,7 @@
 These stories are in sequential order, from earlier on a hypothetical timeline, to further from top to bottom in this order.
 
 # Rebuilding from Nothing
-A mini-campaign about [[Rebuilding from Nothing]]; the crew begin the repair of Lark Station and instigate the very start of the Lark Region's resurgence back to working order as an Armadan Plot threatens to take hold.
+A mini-campaign about [[Rebuilding from Nothing]]; the crew begin the repair of Lark Station and instigate the very start of the Lark Region's resurgence back to working order as an Armadan Plot threatens the security of the Lark Region.
 
 # Raid on Inward Tensions
 [?]<br/>
