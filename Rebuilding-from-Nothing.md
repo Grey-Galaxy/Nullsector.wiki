@@ -61,11 +61,11 @@ Isaac Shepherd:
 | ---------------------------- |
 
 # Players
-**jordanaccount** as Jordan Douglas
-**ruzter7319** as Mary Rose
-**fune1** as Bloo Johnson
-**Samson** Barlowe
-**Malk** as Isaac Shepherd
-**karallie** as Zodarion Sphidros
-**thegoose** as Dante Sawdust
-**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"
+**jordanaccount** as Jordan Douglas<br/>
+**ruzter7319** as Mary Rose<br/>
+**fune1** as Bloo Johnson<br/>
+**Samson** Barlowe<br/>
+**Malk** as Isaac Shepherd<br/>
+**karallie** as Zodarion Sphidros<br/>
+**thegoose** as Dante Sawdust<br/>
+**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
