@@ -48,11 +48,11 @@ The Crew:
 | ---------------------------- |
 
 Jordan Douglas:
-| +1 hoverbike |
+| +1 mail carrier hoverbike |
 | ---------------------------- |
 
 Samson Barlowe:
-| +1 Last-Stand Mauser C96 |
+| +1 "last-stand" Mauser C96 |
 | ---------------------------- |
 
 Zodarion Sphidros:
