@@ -23,7 +23,7 @@ Our standards apply to owner, admins, and players alike, and emphasize minimal a
 Rounds are six (6) hours long, but nobody is obligated to stay the full duration. Null Sector is managed like a D&D campaign, evoking a similar paradigm without the limitations of tabletop. (See MRP Roleplay Ruleset for details)
 
 ## What makes it free?
-Players needn't be worried about constant admin intervention and meme-rounds. The motif prioritizes roleplay wherever possible. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).
+Players needn't be worried about constant admin intervention and meme-rounds, as priorities are roleplay over the rest. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).
 
 ## What is new or unique here?
 Theres quite a bit; highly recommend that you check out the [[Things We Got]].
