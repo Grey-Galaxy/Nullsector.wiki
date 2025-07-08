@@ -29,7 +29,7 @@ Acts the same as the contractor in Frontier; goal is to help others, move ships 
 ***
 
 ## Expeditionary Lodge
-All Lodge personnel may be removed by the Sector Coordinator should the Sector Coordinator deem them unfit for their roles. Acts of Revolt or Violence against the Sector Coordinator by Lodge Members is high treason, which is punished by banishment from the Sector.
+All Lodge personnel may be removed by the Sector Coordinator should the Sector Coordinator deem them unfit for their roles. Acts of Revolt or Violence against the Sector Coordinator by Lodge Members is high treason, which is punished by banishment from the Sector.  When something goes wrong, Lodge personnel contact the Sector Coordinator first, and if things get **real** bad, the Lark Regional Relay.
 
 ### Lodge Supervisor
 Coordinates and pays mercenaries; works together with Sector Coordinator. Allocates funds to Mercenaries for bounties as a way to direct mercenaries towards general efforts. They have free reign to allocate however much they desire so long as it isn’t extortionate or fraud. (Ie. Merc. Coordinators cant take 80% of station funds and allocate it to themselves for doing “such a good job”.)
