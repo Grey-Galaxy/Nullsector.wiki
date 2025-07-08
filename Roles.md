@@ -12,7 +12,7 @@ Acts the same as the pilot in Frontier; be the dedicated pilot. Ship collisions 
 
 ## Lark Station
 ### Sector Coordinator
-Coordinates and pays Lark Station staff; works together with Mercenary Coordinator. Can raise local Security guards as Militia.
+Coordinates and pays Lark Station staff; works together with the Lodge Supervisor and Militia Coordinator. Can raise local Security guards as Militia at Lark Station, and acts as the highest authority in the Lark Region just under the Lark Relay Operator.
 
 ### Militiaman
 Security guard for Lark Station, and generally aims to keep everyone in the Null Sector relatively safe. Directly answers do the Sector Coordinator, but can just as easily quit.
@@ -29,11 +29,16 @@ Acts the same as the contractor in Frontier; goal is to help others, move ships 
 ***
 
 ## Expeditionary Lodge
-### Mercenary Coordinator
-Coordinates and pays mercenaries; works together with Sector Coordinator. Rallies Mercenaries as impromptu Militia justice. Allocates funds to Mercenaries for bounties as a way to direct mercenaries towards general efforts. They have free reign to allocate however much they desire so long as it isn’t extortionate or fraud. (Ie. Merc. Coordinators cant take 80% of station funds and allocate it to themselves for doing “such a good job”.)
+All Lodge personnel may be removed by the Sector Coordinator should the Sector Coordinator deem them unfit for their roles. Acts of Revolt or Violence against the Sector Coordinator by Lodge Members is high treason, which is punished by banishment from the Sector.
+
+### Lodge Supervisor
+Coordinates and pays mercenaries; works together with Sector Coordinator. Allocates funds to Mercenaries for bounties as a way to direct mercenaries towards general efforts. They have free reign to allocate however much they desire so long as it isn’t extortionate or fraud. (Ie. Merc. Coordinators cant take 80% of station funds and allocate it to themselves for doing “such a good job”.)
+
+### Militia Coordinator
+The counterpart to the Lodge Supervisor that rallies Mercenaries as impromptu Militia justice. Accompanies and protects Militia crews on expeditions to ensure their safety, but in turn does **_not_** receive payment from the Lodge. The Militia Coordinator is a high value target just like the Lodge Supervisor.
 
 ### Mercenary
-Does expeditions which sends payout to Mercenary Coordinator; Expeditions pay about 50%, with the rest going to the Mercenary Coordinator whom can allocate the remainder however they please. Mercenaries also utilize the mercenary shipyard console at the Expeditionary Lodge
+Does expeditions which sends payout to Lodge Supervisor; Expeditions pay about 50%, with the rest going to the Mercenary Coordinator whom can allocate the remainder however they please. Mercenaries also utilize the mercenary shipyard console at the Expeditionary Lodge
 
 ***
 
