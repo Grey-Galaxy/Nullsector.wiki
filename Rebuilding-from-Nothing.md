@@ -71,4 +71,44 @@ Isaac Shepherd:
 **thegoose** as Dante Sawdust<br/>
 **Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
 
-## Chapter 2 - ???
+## Chapter 2 - Picking up the Pieces
+For one reason or another, the crew arrive back to Lark at a repair station orbiting it, having thrown away the medals stolen prior. Repairs are underway after the wake of the Armadan attack that left the region nearly empty. It was discovered that a malignant tumor, a spy was present before the attack. As the crew searched "The Pit", an attack from an Armadan planetary gun struck the station, almost destroying it and leaving behind a broken Targeter Relay. It had become apparent that someone is still keeping tabs in the Null, and although there was nothing left for them to take, they were sure to burn bridges behind them. A total blackout was initiated following the attacks, but after contacting the Repair Orbital three times, the Repair Orbital was shot out of the skies, killing Tenzent Ronaj in the process. In the ensuing chaos, Samson Barlow was nearly abducted by an Armadan Scout ship that had passed by, but was quickly rescued before it could arrive to the ruins, where-after it continued to the Strange Signal in the area to conduct repairs. The vessel vanished shortly before the crew arrived to the Strange Signal, but they decided to explore the entrance of its bowels only to find a dead man in military garb next to a Relay Return.
+
+Attacking a random Unidentified Syndicate Vessel that contacted them, the crew watch it warp away in real time. The crew arrive at the Anomalous Geode, hoping to fight some answers. Having fought away local alien infestations the crew find a note reading:
+```
+We're still working on a few things. Call us if you need any assistance.
+-UCE-292196K
+```
+![ursidine](https://github.com/user-attachments/assets/396342ef-f62b-4230-93cd-e520d4ed2073)
+
+Departing for now, the crew wander, searching for more before arriving at a local Temple to Circi, where a short attendant named none other than "UCE-292196K" exclaimed the crew were welcome to stay at the temple for refuge, but the remainder of the scientists and engineers at the temple had long left when the blackout took affect. Learning from the UCE member, the crew determined that they could use a Relay Return to _return_ to the nearest relay, only to send a kind note reminding anyone present at the blast-site to leave shortly before it was obliterated by the Armadan planetary gun.
+
+The crew then happened upon a note in the Military Ruins, addressed to a "John John Johnas":
+```
+Officer John John Johnas,
+You have been dishonorably discharged from service on suspicion of treachery in the Null-Anderen Police.
+
+Report to the Lark Relay. Dismissed.
+```
+Convinced this was of some use, the crew spent much of their time on Lark Station stealing from its vending machines and harassing the local construction worker, "John John Macfurgesson" who explained that though he hadn't met "John John Johnas", he'd heard they were the previous Sector Coordinator of Lark Station before the attack, and that he had been a member of Union J.
+
+With time running out, and with Dante Sawdust stealing from vending machines and incidentally picking apart Lark Station's mid-repair arms, the crew find another Relay Return to use. It was determined that with this additional Return Relay the crew would succeed in their goal of protecting the Null from Armadan incursion by sending a readily-made Service Droid the other side to suicide-bomb; forgetting that the droid was incapable of using welding tools and that where it ended would likely be a blast site.
+
+It became all too clear that "John John Johnas" must have some relation to "OperativeJJJ".
+
+The droid, having read the note the party acquired earlier, was convinced it was John John Johnas on a mission to suicide-bomb what turned out to be a syndicate outpost. Contacted by the outpost, which turned off its IFF and hastily moved to avoid Armadan bombardment, the crew desperately and profusely apologized to the Syndicate agency on the other side, though they weren't convinced. The crew were on a tight budget, not of cash, but time. Sending one final fax before emergency shuttles were called, the crew begged the Syndicate Agents to spare them a moment to strike an agreement they wouldn't regret.
+
+But despite this, a few questions still remain: 
+- What is the Armada planning?
+- Who was "OperativeJJJ" / "John John Johnas"?
+- Why was there a spy within Lark when the Armada could invade?
+- How can the crew translate the mysterious note? [CH1]
+
+**jordanaccount** as Jordan Douglas<br/>
+**ruzter7319** as Mary Rose<br/>
+**fune1** as Bloo Johnson<br/>
+**Phaeton_Nocturne** as Samson Barlowe<br/>
+**Malk** as Isaac Shepherd<br/>
+**deltarune2103** as Maxim Ahmedov<br/>
+**thegoose** as Dante Sawdust<br/>
+**seyna** as Gibba Wrecbr/>
