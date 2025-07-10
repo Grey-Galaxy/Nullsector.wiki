@@ -111,5 +111,5 @@ But despite this, a few questions still remain:
 **Malk** as Isaac Shepherd<br/>
 **deltarune2103** as Maxim Ahmedov<br/>
 **thegoose** as Dante Sawdust<br/>
-**seyna** as Gibba Wrecbr/>
+**seyna** as Gibba Wrec<br/>
 ***
