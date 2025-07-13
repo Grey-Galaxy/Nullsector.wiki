@@ -11,6 +11,8 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Expedition Payouts
 * Improved Bounty Implementations
 * Ship / Grid Collision Damage
+* Ambient Occlusion
+* Custom Text Highlighting + Lore-Centric Special Text Highlighting
 
 # Combat
 * Ship Guns, Missiles, Lasers
