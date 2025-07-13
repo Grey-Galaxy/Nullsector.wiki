@@ -1,4 +1,5 @@
-![image](https://github.com/user-attachments/assets/38421156-479c-4714-a6da-663c0d832378)
+<img src="https://github.com/user-attachments/assets/04df3e1f-91a7-4745-96d0-a21594561b09" width="225" height="240"/>
+
 
 ## What is the Null Sector?
 A Space Station 14 server with a MRP ruleset.
@@ -22,8 +23,5 @@ Our standards apply to owner, admins, and players alike, and emphasize minimal a
 
 Rounds are six (6) hours long, but nobody is obligated to stay the full duration. Null Sector with the mindset of a D&D campaign, evoking a similar paradigm without the limitations of tabletop schedules and management. (See MRP Roleplay Ruleset for details)
 
-## What makes it free?
-Players needn't be worried about constant admin intervention and meme-rounds, as priorities are roleplay over the rest. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).
-
-## What is new or unique here?
-Theres quite a bit; highly recommend that you check out the [[Things We Got]].
+## What separates it from the rest?
+Theres quite a bit, we highly recommend that you check out the [[Things We Got]]. Players needn't be worried about constant admin intervention and meme-rounds, as priorities are roleplay over the rest. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).  When it comes down to it, we honestly aren't too different from other servers, but the familiarity ends with the content.
