@@ -10,6 +10,7 @@ A Space Station 14 server with a MRP ruleset.
 * **Our Discord:** [7923bBkYPb](https://discord.gg/7923bBkYPb)
 * **Our Host:** [Singularity Network](https://www.patreon.com/SingularityNetwork)
 * Additional documentation [here](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing).
+* Please see our [[Guides]] if you are lost, or want to know how certain features work ingame.
 
 ### Common Terminology
 * **Null Sector:** NS
