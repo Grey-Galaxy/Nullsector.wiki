@@ -25,7 +25,7 @@ A vast expanse of space infamously known as a poor and empty region of space scr
 **Capital :** Sector 1 <br/>
 **Official Language :** Niekroniak, Comm-Nac<br/>
 **Market :** None<br/>
-The Armada is a premier galactic military super-state with a linear command structure whose self-proclaimed goal is to establish order in the galaxy at all costs. It is a state consisting solely of a biological robotic-minded species, an artificially created sub-species used for diplomatic engagements, and the abducted organically reprogrammed populi taken as tribute from “Mezzer” worlds to be used as disposable warfront soldiery. The Armada's sole mission statement is to spread "Order" throughout the galaxy under totalitarian systems.
+The Armada is a premier galactic military super-state with a linear command structure whose self-proclaimed goal is to establish order in the galaxy at all costs. It's nation consists solely of a biological robotic-minded species, an artificially created sub-species used for diplomatic engagements, and abducted organically-reprogrammed populi taken as tribute from “Mezzer” worlds to be used as disposable warfront soldiery. The Armada's sole mission statement is to spread "Order" throughout the galaxy under totalitarian systems.
 
 It possess no external market, barring all trade between itself and the remainder of the galaxy. It consists of no financially-backed economy, as all individuals within the Armada amongst its most vital ranks robotically serve the state. Instead, the transfer of materials is conducted through a complex requisition - acquisition system.
 
