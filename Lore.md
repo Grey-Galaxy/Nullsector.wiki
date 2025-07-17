@@ -53,6 +53,8 @@ Dedicated to madness, destruction, and especially the pursuit of wealth, Huemac 
 ### Chaos Cult (Headmaster)
 Followers of the mad god, The Headmaster, are estranged and hard to predict. The beliefs of Headmaster Cultists wildly vary, and their very own tenets conflict with themselves to the point of redundancy. This form of Chaos has been dying for centuries, as it's too weak and poorly-defined to garner followers and power.
 
-### WORKING IN PROGRESS
-old circiabonic
-  description: "Followers of the Ascended Machine are known as Circiabon. Circi is a mythical Tier-3 Infinite-Intelligence that graced robots with consciousness, and vanished without a trace. Tenets support the ascension and reverance of machines, scientific knowledge, and the incorporation of Intelligencial gods as aspects of Circi. This faith has been dying for centuries, overtaken by Circibonic."
+### Old Circiabonic
+Followers of the Ascended Machine are known as the Circiabon. Circi is a mythical Tier-3 Infinite-Intelligence that graced robots with consciousness, and vanished without a trace. Its tenets support the ascension and reverence of machines, scientific knowledge, and the incorporation of Intelligential gods as aspects of Circi. This faith has been dying for centuries, overtaken by Circibonic.
+
+### Circibonic
+Created by the Circibon, blessed machines granted Tier-2 sapience by Circi, the Circibonic (not to be confused with Circi**a**bonic) followers venerate the advancement of technology above all else. Ironically, Circibonic rids itself of theocratic beliefs altogether despite it's proven roots to Circi, and instead remark Circi as just yet another technological advancement to pursue rather than a deity."
