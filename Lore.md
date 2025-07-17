@@ -36,6 +36,23 @@ The antagonists of the Null Sector are the [[Subsidiary Companies]] that the Arm
 ***
 
 # The Wayside
-See [[Wayside States]] for additional lore about the galactic powers beyond the Null Sector.
+See [[Wayside States]] for additional lore about the galactic powers beyond the Null Sector. There are additional [[Stories]] that arise here and there.
 
-There are additional [[Stories]] that arise here and there.
+## Faith and the Galaxy
+Religion in the Galaxy is a-typical, and theologically hostile.
+
+### Maglubiyet Theocratism 
+Vehement worshippers of the goblinic war god of greed, Maglubiyet, adhere to the doctrines that decry Felinids as a slave race to the rightful theocratic empire of Arialial. Arialial Goblins venerate Hobgoblins as demigods, above their own race, despite an Armada's purge leaving the Hobgoblin race entirely extinct.
+
+### Armadan Restorationism
+A strict military doctrine based the Armadan Code believing in the supremacy of a singular meritocratic Armadan military government to dictate all species in order to protect the universe from harm. Armadan restorationists are not religious, and in fact, are antitheists; demanding the death of all gods and worship of gods. This is not to be confused with the Armadan Code of Law, though Armadan restorationism draws from it heavily it separates itself with a tumultuous and fluid tenantry that the original Armadan code forbids.
+
+### Chaos Cult (Huemac)
+Dedicated to madness, destruction, and especially the pursuit of wealth, Huemac cultists are a selfish unorganized bunch that thrive on indulgence and cruelty. Other followers of Huemac-Chaos venerate Huemac as a malevolent god of wealth and power, believing that in _avoiding_ his gaze, they can achieve great riches. Despite the Armada's best efforts, Huemac cultists seep into even the tightest niches in the galaxy.
+
+### Chaos Cult (Headmaster)
+Followers of the mad god, The Headmaster, are estranged and hard to predict. The beliefs of Headmaster Cultists wildly vary, and their very own tenets conflict with themselves to the point of redundancy. This form of Chaos has been dying for centuries, as it's too weak and poorly-defined to garner followers and power.
+
+### WORKING IN PROGRESS
+old circiabonic
+  description: "Followers of the Ascended Machine are known as Circiabon. Circi is a mythical Tier-3 Infinite-Intelligence that graced robots with consciousness, and vanished without a trace. Tenets support the ascension and reverance of machines, scientific knowledge, and the incorporation of Intelligencial gods as aspects of Circi. This faith has been dying for centuries, overtaken by Circibonic."
