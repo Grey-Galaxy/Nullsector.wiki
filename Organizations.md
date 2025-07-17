@@ -51,6 +51,9 @@ There is only one requirement to be an official member: A member’s name must s
 A brown, beige, crimson, pale and blue darkened striped banner. Alternatively, a brown background with a golden and elaborately drawn J. in the center.
 <br/>![unionj](https://github.com/user-attachments/assets/be076402-25b3-452e-ae9f-5d73f4e38d51)
 
+### Mechanics
+- All members start with the name "John". No exceptions.
+
 ## Armadan Exiles
 **Tag**: AME<br/>
 **Affiliations**: NGC<br/>
