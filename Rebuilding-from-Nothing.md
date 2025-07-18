@@ -35,11 +35,6 @@ After sending an emergency distress signal into space, the crew could do very li
 
 It was evident that the Armada launched a very small yet precise strike on Lark Station, an unwittingly tiny and insignificant station in the Null. A report written by the crew confirmed as much, and suspicious goings-on were afoot. An emergency repair crew was called to the Lark Station, as repair efforts have begun to go underway. Just as envoy thanked the crew for their bravery, the crew realize all the medals have vanished, and a suspiciously medal-box-shaped Isaac Shepherd stood by; clearly they were just misplaced.
 
-- What were they after?
-- Who was "OperativeJJJ"?
-- Where did all the medals go?
-- How can the crew translate the mysterious note?
-
 ***
 The Crew:
 | +1 friendly barrier (pet) |
@@ -96,12 +91,34 @@ With time running out, and with Dante Sawdust stealing from vending machines and
 
 It became all too clear that "John John Johnas" must have some relation to "OperativeJJJ".
 
-The droid, having read the note the party acquired earlier, was convinced it was John John Johnas on a mission to suicide-bomb what turned out to be a syndicate outpost. Contacted by the outpost, which turned off its IFF and hastily moved to avoid Armadan bombardment, the crew desperately and profusely apologized to the Syndicate agency on the other side, though they weren't convinced. The crew were on a tight budget, not of cash, but time. Sending one final fax before emergency shuttles were called, the crew begged the Syndicate Agents to spare them a moment to strike an agreement they wouldn't regret.
+The droid, having read the note the party acquired earlier, was convinced it was John John Johnas on a mission to suicide-bomb what turned out to be a syndicate outpost. Contacted by the outpost, which turned off its IFF and hastily moved to avoid Armadan bombardment, the crew desperately and profusely apologized to the Syndicate agency on the other side, though they weren't convinced. The crew were on a tight budget, not of cash, but time. Sending one final fax before emergency shuttles were called, the crew begged the Syndicate Agents to spare them a moment to strike an agreement they wouldn't regret. It was at this time that a Reach III Luxury Liner visited the Lark Region, slowly on course to Lark Station.
+
+Meeting with Operator Theta, the crew learn that the transport they had shot at was transporting vast stores of gold which hot ejected during their escape. In order to negotiate a favor from the Syndicate, the crew needed to replace the lost gold. Readily searching nearby wrecks to stock up on supplies, the group depart to a nearby Deep-Space Black-Site where they ventured past swathes of mines, turrets, and twisting passages that were blown clear by Jordan's magical Book of Fireball. Isaac accidentally locked himself into the vault, taking the opportunity to swim the wealth before begging the rest of the crew to get them out simultaneously as an Armadan Planetary Cannon begins charging, narrowly escaping with a non-functioning Jammer in tow and a Syndicate Thief's toolbox found in the hallways.
+
+Arriving to meet Operator Theta once more, the crew hand over the entirety of the treasure hordes they found. The Syndicate Operator, still wary of the crew, agreed to help fix the Jammer with a fair warning to not shoot at their transport ships again, or face dire consequences. The Jammer was fixed in the nick of time, and the Planetary Gun missed its mark from Lark Station, instead absolutely obliterating an unsuspecting contractor's asteroid home thousands of meters away. The UNJ Reach III Luxury Liner arrived on the outskirts Lark Station, welcoming any and all crew in the area to board for food, drinks, games and a place to stay should they choose to do so.
+
+Breathing a sigh of relief, Mary Rose suggests that the crew pay the Reach III a visit, and to ask a few questions. Agreeing to do so, the crew pay John John Gabenson a visit, Luxury-Liner Pilot for Union J. Gabenson explained that the Reach III was here for a temporary pit-stop on its route to the New Galactic Congress' space to deliver it's cryogenically-frozen crew before leaving to the Rogue Sector for a full round return to the Null. Gabenson welcomed the crew to stay for as long as they wish, and to use the scientific, medical, and service facilities as much as they'd like, answering the crew's questions about Union J's benefits and system. Seeing their opportunity, Jordan Douglas, Mary Rose, and Isaac Shepherd negotiated to have Gabenson send a request to Union J for another construction crew to contract, which was obliged for a total sum of $100,000 after the %50 discord given by the Union to its members. Mary Rose returned to Lark Station to meet with John John MacFurgesson, apologizing for Dante Sawdust's actions, having ripped an arm from Lark Station away mid-repairs. Rose handed John a Pizza Box and some watered-down beer with an apology note, convincing the grungy construction worker to take $100,000 from Station Funds so the crew can purchase additional contractors to get the Lark Repair Relay back in working order.
+
+***
+Jordan Douglas:
+| +1 fireball spellbook |
+| ---------------------------- |
+
+Mary Rose:
+| +1 portable recharger |
+| ---------------------------- |
+
+Maxim Ahmedov:
+| +1 ten-thousand-point research disk|
+| ---------------------------- |
+
+Isaac Shepherd:
+| +1 agent ID card |
+| ---------------------------- |
 
 But despite this, a few questions still remain: 
-- What is the Armada planning?
-- Who was "OperativeJJJ" / "John John Johnas"?
-- Why was there a spy within Lark when the Armada could invade?
+- What is the Armada planning? What do they want?
+- Who was "OperativeJJJ" / "John John Johnas"? Why was there a spy within Lark when the Armada could invade?
 - How can the crew translate the mysterious note? [CH1]
 
 **jordanaccount** as Jordan Douglas<br/>
@@ -112,4 +129,3 @@ But despite this, a few questions still remain:
 **deltarune2103** as Maxim Ahmedov<br/>
 **thegoose** as Dante Sawdust<br/>
 **seyna** as Gibba Wrec<br/>
-***
