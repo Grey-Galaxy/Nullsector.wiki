@@ -126,6 +126,7 @@ But despite this, a few questions still remain:
 **fune1** as Bloo Johnson<br/>
 **Phaeton_Nocturne** as Samson Barlowe<br/>
 **Malk** as Isaac Shepherd<br/>
-**deltarune2103** as Maxim Ahmedov<br/>
+**karallie** as Zodarion Sphidros<br/>
 **thegoose** as Dante Sawdust<br/>
-**seyna** as Gibba Wrec<br/>
+**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
+**deltarune2103** as Maxim Ahmedov<br/>
