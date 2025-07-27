@@ -29,7 +29,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Occasional D&D-Esque Mini-Campaigns 
 
 # Extra Admin Tools
-* Time Transfer Tool
+* Time Transfer Tool (rare circumstances, largely unused)
 * GetTileCount Command
 * Bank and Checkbalance Commands
 
