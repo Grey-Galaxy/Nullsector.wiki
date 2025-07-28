@@ -43,7 +43,7 @@ Companies by and for players with changes that have been verified and continue t
 **Affiliations**: NGC<br/>
 **Creator**: lukezurg22<br/>
 **Description**: <br/>
-A member of the New Galactic Congress, Union J is a group of hard working men and women who make and break things; contractually neutral but often favors the NGC and law enforcement affairs in practice.
+A member of the New Galactic Congress, Union J is a group of hard working men and women who make and break things; contractually neutral but favors the NGC and law enforcement affairs in practice.
 
 There is only one requirement to be an official member: A member’s name must start with or sound like “John”. All official members are given living stipends and benefits, whereas all other “non-members” are given the privilege to work for Union J., which has otherwise provided itself upon being an organization built on honest labor.
 
