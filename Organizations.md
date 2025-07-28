@@ -98,3 +98,13 @@ A collective based on a distant remote zone of space, the enigmatic Ursidine Col
 A horizontal banner with a white top and light-purple bottom. A black circle rests on the center with abstract light-purple and black calligraphic iconography within the circle.
 <br/>![image](https://github.com/user-attachments/assets/0f6833df-c9f4-4403-bfbb-a817ebf121c5)
 
+## NexWealth Consortium<br/>
+**Tag**: NWC<br/>
+**Affiliations**: Rogue<br/>
+**Creator**: raposa3573 (RAP0SA)<br/>
+**Description**: <br/>
+Though nobody knows when the NexWealth Consortium formed, it's universally agreed that when the beginnings of Rogue-Null interstellar trade began, they were already there. Born from Rogue Financiers, the NWC grew into an enigmatic cartel of smuggling, takeovers and illicit deals. Their people are called "agents", who wear black suits and blank expressions leading to frequent confusions between the NWC and the Armada. Operating in luxurious vessels, their agents are known for being cold and relentless. Despite their organization being a criminal one, the NWC has a reputation for flawless transactions, and a brutal internal order held together by a stringent, almost Armadan discipline. Even Their motto carries a mystique: "Fortune favors the discreet.
+
+<br/>**Iconography**:<br/>
+An old-fashioned forked black-banner with a neon green NexWealth logo on the left.
+<br/>![image](https://github.com/user-attachments/assets/a9ef1416-87d8-4a4b-be33-f91b232ab028)
