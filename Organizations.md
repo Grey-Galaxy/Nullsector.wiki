@@ -81,7 +81,7 @@ A white triple-bladed fan spanning the entire length of the banner out of view u
 **Affiliations**: none<br/>
 **Creator**: lukezurg22<br/>
 **Description**:<br/>
-The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental body of Cerceakan within the Null Sector. Despite their grounded home territory, the C1R are not here to govern, but to extract and develop in the name of their homeworld. In return for research material, the C1R provide rudimentary throwaway research vessels to the Null's inhabitants.
+The Cerceakan Reaches, Expanse, or Yards, are an extension of the governmental body of Cerceakan within the Null Sector that is no less deeply religious than their origins. Despite their grounded home territory; the C1R are not present in the Lark Region to govern, but to learn and develop in the name of their homeworld. C1R provide rudimentary throwaway research vessels to the Null's inhabitants in return for freedom to spread the faith of Circi, and the freedom to conduct their own research in the region.
 
 <br/>**Iconography**:<br/>
 An aggressive computer-rendered view of a reactor core, believed to be an eye of Circi, god of robotics.
