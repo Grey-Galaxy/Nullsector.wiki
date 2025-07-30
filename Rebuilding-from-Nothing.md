@@ -114,19 +114,27 @@ Maxim Ahmedov:
 
 Isaac Shepherd:
 | +1 agent ID card |
+
 | ---------------------------- |
 
-But despite this, a few questions still remain: 
-- What is the Armada planning? What do they want?
-- Who was "OperativeJJJ" / "John John Johnas"? Why was there a spy within Lark when the Armada could invade?
-- How can the crew translate the mysterious note? [CH1]
+# Chapter 3 - Scraping the Rot
+Amidst the crew's hunt for him, John Johnas sent a fake letter to the Sector Coordinator warning of a dire call to emergency from all staff in the Lark Region, leaving the sector empty. John John MacFurgesson, the recently enacted Sector Coordinator told the crew of such letter, and that he'll need to be leaving. In order to prevent what's going on, the crew began their investigations with a small briefing from MacFurgesson:
+The jammer set in place has given the Rogue Relay enough time to decipher what exactly is going on in the Null. The corpse the crew had found turned out to be an Armadan secret agent, corresponding to series of mysterious transmissions from somewhere in the Lark Region, possibly a rogue asteroid indicating that the spy is still around. Everyone unanimously decided to switch to a Reach III, not realizing its extremely slow travel speed would hinder them for the worst yet to come.
 
-**jordanaccount** as Jordan Douglas<br/>
-**ruzter7319** as Mary Rose<br/>
-**fune1** as Bloo Johnson<br/>
-**Phaeton_Nocturne** as Samson Barlowe<br/>
-**Malk** as Isaac Shepherd<br/>
-**karallie** as Zodarion Sphidros<br/>
-**thegoose** as Dante Sawdust<br/>
-**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
-**deltarune2103** as Maxim Ahmedov<br/>
+Handed a fax transmission:
+```
+At Na Armada,
+Na Bashniakem henzak na Cemm'iinem sarai za. "Tzammak nah tzign'aal." Ya atak na RII-LEH ak. Lo Y'iin Z'aan.
+-JJJ
+```
+The crew put forth a public bounty to translate their notes, answered by none other than UCE-292196K who offered his services in exchange for the crew's spare, broken FTL drive and a half the price of 20,000 they offered. The note translated to "To the Armada, the fools understand the communications for you. "Jam the Signal". I am going to "RII-LEH" now. Loyal I remain." An earlier remark on communications simply read "Station sighted", and even worse the lattermost notes they handed over cited the Armada's intentions to purge "revolutionaries" or "rebels" in the Lark Region, likely on a hunt for Exiles migrating here. It seemed as if the spy was assisting them in sabotaging, and massacring anyone they deemed a target, leaving ruins in their wake. Dante Sawdust, in guilt for having shredded a newly acquired pet fox in the ship's grinder, threw himself into its blades thrice, pulverizing his body into a mush as the crew see a now-destroyed Fourth Cargo Depot.
+
+The crew's confusion turned to anger, as the spy must have been half way out of the Null by now, and with little time they rushed, finding their hideout and discovering the falsified stamps that misled MacFurgesson to leave the sector without official Lark Relay oversight. Scanners suggest that the nearby ADS sighted John Johnas' ship on its departure, and is the last known source of information of his whereabouts, which must have been why he sent the warning to keep people away from it. It worked very well, but hadn't stopped the faulty automated vessel from attacking the crew's ship, leading to a pitched battle tooth for tooth, arm for arm ending with both ships disabled.
+
+Jordan Douglas was thrown into the reaches of space, two members lost to the void and the Rogue AI's systems were forced to shut down on boarding, but the turrets inside prevented the crew from going inside. Worst yet, its automated self-destruct activated on a twenty-minute timer, pressuring Samson Barlowe to have a mental break and snap, ushering repairs on the Reach III and begin departure after the rest of the crew were aboard.
+
+An explosion behind the Reach III rocked The Empty, and the last hopes to track down John Johnas were lost as he gloated his final goodbyes over comms. The spy is gone, and the crew fear that only the worst is yet to come, and only the greatest diligences could save the Null, now.
+
+-What can our intrepid crew do to prepare for the oncoming storm?-
+ 
+# Chapter 4 - 
