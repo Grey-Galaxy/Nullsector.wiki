@@ -1,6 +1,8 @@
 _The Armada employs highly autonomous military subsidiary-companies to financially tie itself to the rest of the galaxy, and to expand and occupy its domain. Each company acts on different principles with different forms of command, but all of them belong to the Armadan premier galactic power._
 <br/>![Armada](https://github.com/user-attachments/assets/0a72c45b-841d-46d3-a489-cca633173630)
 
+This list is ordered from the (typically) least, to most violent.
+
 # ANZAC
 <img src="https://github.com/user-attachments/assets/300ecb46-4380-4a6b-bc8f-4fdc90e92a6c" width="200" height="130"/><br/>
 
