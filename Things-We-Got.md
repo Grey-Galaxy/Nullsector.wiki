@@ -30,6 +30,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Custom Text Highlighting + Lore-Centric Special Text Highlighting
 * Occasional D&D-Esque Mini-Campaigns 
 * Craftable Stairs
+* Coffee Machines
 
 # Extra Admin Tools
 * Time Transfer Tool (rare circumstances, largely unused)
