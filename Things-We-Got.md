@@ -13,6 +13,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Ship / Grid Collision Damage
 * Ambient Occlusion
 * Smoothly-Animated Airlocks
+* R&D Computer Graphical Tech Tree
 
 # Combat
 * Ship Guns, Missiles, Lasers
