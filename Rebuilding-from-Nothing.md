@@ -145,4 +145,20 @@ UCE-292196K explained that the crew and what's left of Lark seemingly had little
 
 -What can our intrepid crew do to prepare for the oncoming storm? Will they ever return?-
 
+jordanaccount** as Jordan Douglas<br/>
+**fune1** as Bloo Johnson<br/>
+**Phaeton_Nocturne** as Samson Barlowe<br/>
+**karallie** as Zodarion Sphidros<br/>
+**thegoose** as Rosie-Meesei br/>
+**deltarune2103** as Maxim Ahmedov<br/>
+**wendyribstonofpippin** as Flora Pershing<br/>
+
 # Chapter 5
+
+jordanaccount** as Jordan Douglas<br/>
+**fune1** as Bloo Johnson<br/>
+**Phaeton_Nocturne** as Samson Barlowe<br/>
+**karallie** as Zodarion Sphidros<br/>
+**thegoose** as Rosie-Meesei br/>
+**deltarune2103** as Maxim Ahmedov<br/>
+**wendyribstonofpippin** as Flora Pershing<br/>
