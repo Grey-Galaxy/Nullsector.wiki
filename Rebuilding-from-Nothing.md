@@ -135,6 +135,9 @@ Jordan Douglas was thrown into the reaches of space, two members lost to the voi
 
 An explosion behind the Reach III rocked The Empty, and the last hopes to track down John Johnas were lost as he gloated his final goodbyes over comms. The spy is gone, and the crew fear that only the worst is yet to come, and only the greatest diligences could save the Null, now.
 
--What can our intrepid crew do to prepare for the oncoming storm?-
  
-# Chapter 4 - 
+# Chapter 4 - For The Worst
+Having narrowly escaped the capture of the spy, John Johnas, the crew repair their Reach III vessel in lieu of the fight with the ADS. Amongst their wreckage however, they discover an AI compacted chipset that had survived the self-detonation, and the AI core embedded in a nearby asteroid. They hauled it aboard their ship, only to insert the AI ship into a potato and delicately cram it into the core, which in a turn of events had somehow worked. The exception is that the AI core was effectively deranged, speaking to the crew in an antiquated accent in addition to doing so in cryptic riddles.
+
+
+-What can our intrepid crew do to prepare for the oncoming storm?-
