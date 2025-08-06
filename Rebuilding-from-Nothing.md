@@ -139,5 +139,10 @@ An explosion behind the Reach III rocked The Empty, and the last hopes to track 
 # Chapter 4 - For The Worst
 Having narrowly escaped the capture of the spy, John Johnas, the crew repair their Reach III vessel in lieu of the fight with the ADS. Amongst their wreckage however, they discover an AI compacted chipset that had survived the self-detonation, and the AI core embedded in a nearby asteroid. They hauled it aboard their ship, only to insert the AI ship into a potato and delicately cram it into the core, which in a turn of events had somehow worked. The exception is that the AI core was effectively deranged, speaking to the crew in an antiquated accent in addition to doing so in cryptic riddles.
 
+The AI was not entirely sane. It was made of a mushy potato, a chipped AI core, and antiquated Cornish. If it remembered anything, it was a handful to extract. The crew lost hope, as an Armadan subsidiary vessel was sighted approaching the border of the Null Sector. Armadan defense orbitals began to rise, and in a desperate time the crew approached the only one they knew who could help, UCE-292196K.
 
--What can our intrepid crew do to prepare for the oncoming storm?-
+UCE-292196K explained that the crew and what's left of Lark seemingly had little other choice, given that they must either choose to stay and fight against odds they surely could not beat, or to run and hope there was something left to return to on their return, if they could even return at all. After some time of deliberation, the crew unanimously agreed to free, leaving the Charon and Marauder weapons stored in the Temple of Circi as "just in case" to be taken back to the Cerceakan. Along the way, Mary Rose departs from the crew on a rogue asteroid wayfaring station.
+
+-What can our intrepid crew do to prepare for the oncoming storm? Will they ever return?-
+
+# Chapter 5
