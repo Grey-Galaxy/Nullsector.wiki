@@ -14,7 +14,7 @@ A “mostly uninhabited” lawless region of space bordering Sectors 2 & 3. The 
 # Null Sector (the setting)
 <img src="https://github.com/user-attachments/assets/acc52d32-3659-4d0c-bf35-d06589772e5f" width="270" height="250"/><br/>
 <img src="https://github.com/user-attachments/assets/6c707991-1163-4e9b-b263-543a89cb729e" width="270" height="250"/><br/>
-A vast expanse of space infamously known as a poor and empty region of space scrapped of all its worth. Bordering the Armada to its Galactic-East, the wild frontier of the null sector is protected by mercenary groups, private security firms and impromptu Militia. When malintent Armadan Subsidiary crews threaten to approach, it is up to the militia to arise to the occasion. The Null Sector has no government, order is kept through economic incentives. Above all else, all Null Sector organizations fight for their own freedoms, commonly united against Armadan scout ships as lieu of a great, _uncompromising_ threat. This server takes place in the [[Lark Region]] of Null Sector space.
+The Null Sector is a vast expanse infamously known as a poor and empty region of space already having been scrapped of all its worth. The Null Sector borders the Armada to its Galactic-East, but has no police force. It is protected by mercenary groups, private security firms and impromptu Militia. When malintent Armadan Subsidiary crews threaten to approach, it is up to the militia to arise to the occasion. The Null Sector has no government, order is kept through economic incentives. Above all else, all Null Sector organizations fight for their own freedoms, commonly united against Armadan scout ships as lieu of a great, _uncompromising_ threat. This server takes place in the [[Lark Region]] of Null Sector space.
 
 ***
 
