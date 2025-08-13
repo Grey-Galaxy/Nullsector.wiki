@@ -180,3 +180,4 @@ Jordan, Gibba, and also on behalf of Zodarion who casually froze to death in the
 **ruzter7319** as Mary Rose<br/>
 **Malk** as Isaac Shepherd<br/>
 **Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
+**Sen** as Gibba Wrec<br/>
