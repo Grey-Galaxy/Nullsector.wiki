@@ -163,6 +163,10 @@ Fearing no other option but to fight, Jordan and Gibba ready their improvised we
 
 Jordan explained "We want a way off this rock. We don't have much to give.", and Gibba affirmably agreed in goblin-speak that nary a soul but her could understand, but felt was true. Captain Gale and his crew "Kemak va'as Armada" were present for a mission not disclosed, but in a moment of aside between Mark and his Navigations Officer, they agreed that perhaps what's left of the Reach III crew could be of some use to them. As it turned out, Mark's crew were staunch rivals of the Armadan group that is hunting the crew as they spoke, but he himself could do nothing to come into direct conflict with that crew's captain.
 
+The Crew:
+| -all personal items |
+| ---------------------------- |
+
 Jordan, Gibba, and also on behalf of Zodarion who casually froze to death in their wooden shelter, agreed to hunt and kill Mark's rival, and to depart with all of their belongings to Mark's crew in return for Rosie-Meesei's revival. Mark dons the Meesei's cloak, satisfied with mission success, and the crew return to the fortification past a galactic war map to warp back to Mark's ship to buy the crew time to prepare for their confrontation with their hunters, with the aid of the Kemak va'as Armada behind them.
 
 # Player Roster
