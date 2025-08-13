@@ -56,16 +56,6 @@ Isaac Shepherd:
 | +1 emergency-access card |
 | ---------------------------- |
 
-# Players
-**jordanaccount** as Jordan Douglas<br/>
-**ruzter7319** as Mary Rose<br/>
-**fune1** as Bloo Johnson<br/>
-**Phaeton_Nocturne** as Samson Barlowe<br/>
-**Malk** as Isaac Shepherd<br/>
-**karallie** as Zodarion Sphidros<br/>
-**thegoose** as Dante Sawdust<br/>
-**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
-
 ## Chapter 2 - Picking up the Pieces
 For one reason or another, the crew arrive back to Lark at a repair station orbiting it, having thrown away the medals stolen prior. Repairs are underway after the wake of the Armadan attack that left the region nearly empty. It was discovered that a malignant tumor, a spy was present before the attack. As the crew searched "The Pit", an attack from an Armadan planetary gun struck the station, almost destroying it and leaving behind a broken Targeter Relay. It had become apparent that someone is still keeping tabs in the Null, and although there was nothing left for them to take, they were sure to burn bridges behind them. A total blackout was initiated following the attacks, but after contacting the Repair Orbital three times, the Repair Orbital was shot out of the skies, killing Tenzent Ronaj in the process. In the ensuing chaos, Samson Barlow was nearly abducted by an Armadan Scout ship that had passed by, but was quickly rescued before it could arrive to the ruins, where-after it continued to the Strange Signal in the area to conduct repairs. The vessel vanished shortly before the crew arrived to the Strange Signal, but they decided to explore the entrance of its bowels only to find a dead man in military garb next to a Relay Return.
 
@@ -134,7 +124,6 @@ The crew's confusion turned to anger, as the spy must have been half way out of 
 Jordan Douglas was thrown into the reaches of space, two members lost to the void and the Rogue AI's systems were forced to shut down on boarding, but the turrets inside prevented the crew from going inside. Worst yet, its automated self-destruct activated on a twenty-minute timer, pressuring Samson Barlowe to have a mental break and snap, ushering repairs on the Reach III and begin departure after the rest of the crew were aboard.
 
 An explosion behind the Reach III rocked The Empty, and the last hopes to track down John Johnas were lost as he gloated his final goodbyes over comms. The spy is gone, and the crew fear that only the worst is yet to come, and only the greatest diligences could save the Null, now.
-
  
 # Chapter 4 - For The Worst
 Having narrowly escaped the capture of the spy, John Johnas, the crew repair their Reach III vessel in lieu of the fight with the ADS. Amongst their wreckage however, they discover an AI compacted chipset that had survived the self-detonation, and the AI core embedded in a nearby asteroid. They hauled it aboard their ship, only to insert the AI ship into a potato and delicately cram it into the core, which in a turn of events had somehow worked. The exception is that the AI core was effectively deranged, speaking to the crew in an antiquated accent in addition to doing so in cryptic riddles.
@@ -145,20 +134,45 @@ UCE-292196K explained that the crew and what's left of Lark seemingly had little
 
 -What can our intrepid crew do to prepare for the oncoming storm? Will they ever return?-
 
-jordanaccount** as Jordan Douglas<br/>
+# Chapter 5 - Unto the Crash Site
+Flying their Reach-III away from the Lark Region towards Pandaan as suggested by UCE-292196K, all was well, until Bloo Johnson decided to take out the crew's friendly pet barrier from his bag. It seemed it was a "she", because it had been laying thousands of eggs for the last few weeks in the deepest recesses of Johnson's bag, and he hadn't noticed until the worst possible time.
+
+Before we knew it, the barrier bugs overwhelmed the ship, chewing at our wires and hull, causing it to crash land at their destination. With enough luck, most of the crew survived, chiefly Jordan Douglas, Rosie-Meesei, and Zodarion Sphidros alongside a Goblin that had snuck aboard named Gibba Wrec. The barrier bugs thankfully hadn't gotten to the Antimatter Engine
+
+The Crew:
+| -1 friendly barrier (pet) |
+| ---------------------------- |
+
+Unbeknownst to the crew, two Armadan vessels were on approach to Pandaan following the Reach III before its landing. Worse yet, the lands of Pandaan's northern frozen caps were inhospitable to all but the wildlife, which themselves were ravenous Argocyte aliens. The ship was a wreck, and the crew couldn't just rebuild it, especially with the limited amount of time they had until they would die to frostbite.
+
+Whilst fending off a hoard of Argocytes, Zodarion discovered a small tower nearby the crash site. Its entrance was incredibly tiny, and heavily sealed. Though the crew nearly met their end in the night by the Argocytes, with Jordan desperately scrambling to his hoverbike to get away from one, a gunshot rang in the night, leaving it dead before his feet. Finally making it inside the hobble fortification they completed, the crew asked each other about who kept that last-stand pistol that Samson had, but to everyone's surprise; Samson Barlow's pistol had been lost since they crash-landed, and the gunshot was that of a long range snipers rifle.
+
+The following morning, as the thundering footsteps of Argocyte Giants mulled away to their nests, the crew discovered a small fortress-like bastion in the East End of the Crash Site, and a small ruined hut in the North. The former was well-defended, and its protection systems worked almost too well. Moreso, the crew began exchanging notes with a strange group of people as the days passed. Every waking night, the crew would fend against the Argocyte hoard, and Jordan would perform desperate surgeries to stave off frostbite, with Gibba nearly losing her legs to the cold and suffering a permanent skull-softening. Ironically, the frost-induced brain damage seemed to bother Gibba very little, if at all.
+
+The following mornings were hellish, as two gargantuan vessels the size of continents warped above into the atmosphere, warping the gravity of the planet. On one hand, the crewmates without mag-boots experienced difficulty moving, whilst on the other they found it far easier to float above the pools of liquid plasma. The crew and their stowaway, after a bit of miscommunication (the crew banged on the fortification doors and attempted to hack them for the better of nearly an hour) and confrontation with the Fortification's Turrets, brokered a deal with the people inside to repair and re-power a Communications Relay tower close-by.
+
+During the day, the crew did their best and successfully used spare batteries from the beacon tower found earlier when they landed to power the relay, but the worst was yet to come. The night after was the worst they had ever seen, countless monstrous Argocytes poured into the valleys tripping over their many legs to destroy the relay, shot down one by one by a crew determined to weather the cold and defend their only chance to escape.
+
+During the fight, Rosie-Meesei threw-down with an Argocyte over a plasma river, wrestling it in the weightless air held up by the vessels above. The Argocyte lit aflame after gracing the river, before biting Rosie-Meesei deep through her improvised armour and cloak, lighting her ablaze alongside it. Rosie flew into the canyon-side, bursting into flames. The following morning was bittersweet, as Jordan and Zodarion looked outside to see Gibba's body lying cold and dying on their front door, but no sign of Rosie. Jordan's emergency surgery prevailed, but Gibba was in no mood to celebrate, informing Jordan that the relay was safe, but at a heavy cost.
+
+Whilst Zodarion stayed behind to rest, Jordan and Gibba ventured out to see the relay in ruins, but still functional. Nearby was the body of Rosie-Meesei, burnt to ash. With little options, Jordan and Gibba held a small funeral in Meesei's honour, taking her captain's cloak to remember her by before venturing forth to the Fortification.
+
+"We did what you asked, now can you help us?" exclaimed Jordan to the sealed blast doors, which opened shortly after revealing two heavily armed and armored individuals. They spoke with intensely thick accents, and demanded to see the relay to which Gibba and Jordan obliged. Satisfied that their demands are met, the two explain that their mission is classified, but that they recognize the Reach III and its crew as wanted by the Armada for execution, particularly from a subsidiary captain whose ship rests in the atmosphere above alongside theirs.
+
+Fearing no other option but to fight, Jordan and Gibba ready their improvised weapons, praying that the end can only come swiftly, but the strangers did not strike. "What do you want? You're not our target, and aren't much of a use to us. We'll be leaving soon." stated the first, introducing itself as Subsidiary Captain "Mark Gale" alongside his Second Lieutenant Navigator who chose to remain bitterly silent, other than to calmly agree with whatever Mark was saying.
+
+Jordan explained "We want a way off this rock. We don't have much to give.", and Gibba affirmably agreed in goblin-speak that nary a soul but her could understand, but felt was true. Captain Gale and his crew "Kemak va'as Armada" were present for a mission not disclosed, but in a moment of aside between Mark and his Navigations Officer, they agreed that perhaps what's left of the Reach III crew could be of some use to them. As it turned out, Mark's crew were staunch rivals of the Armadan group that is hunting the crew as they spoke, but he himself could do nothing to come into direct conflict with that crew's captain.
+
+Jordan, Gibba, and also on behalf of Zodarion who casually froze to death in their wooden shelter, agreed to hunt and kill Mark's rival, and to depart with all of their belongings to Mark's crew in return for Rosie-Meesei's revival. Mark dons the Meesei's cloak, satisfied with mission success, and the crew return to the fortification past a galactic war map to warp back to Mark's ship to buy the crew time to prepare for their confrontation with their hunters, with the aid of the Kemak va'as Armada behind them.
+
+# Player Roster
+**jordanaccount** as Jordan Douglas<br/>
 **fune1** as Bloo Johnson<br/>
 **Phaeton_Nocturne** as Samson Barlowe<br/>
 **karallie** as Zodarion Sphidros<br/>
-**thegoose** as Rosie-Meesei br/>
+**thegoose** as Dante Sawdust / Stardust,and Rosie-Meesei<br/>
 **deltarune2103** as Maxim Ahmedov<br/>
 **wendyribstonofpippin** as Flora Pershing<br/>
-
-# Chapter 5
-
-jordanaccount** as Jordan Douglas<br/>
-**fune1** as Bloo Johnson<br/>
-**Phaeton_Nocturne** as Samson Barlowe<br/>
-**karallie** as Zodarion Sphidros<br/>
-**thegoose** as Rosie-Meesei br/>
-**deltarune2103** as Maxim Ahmedov<br/>
-**wendyribstonofpippin** as Flora Pershing<br/>
+**ruzter7319** as Mary Rose<br/>
+**Malk** as Isaac Shepherd<br/>
+**Jshilingthe15th** as Eresus Gertschi, and "friendly barrier"<br/>
