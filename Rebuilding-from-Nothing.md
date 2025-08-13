@@ -1,4 +1,4 @@
-## Chapter 1 - A Lark in The Night
+# Chapter 1 - A Lark in The Night
 Mary Rose, Jordan Douglas, Bloo Johnson, Samson Barlowe, Isaac Shepherd, Zodarion Sphidros, Dante Sawdust, and Eresus Gertschi awake on the remains of Lark Station following a sudden and violent attack, which was only later discovered to be Armadan. Initially without air, water, nor food, the skeleton crew scrounged and scrapped what remains of Lark.  Eresus Gertschi, heroically sacrificed himself to the irradiated engineering bay to get power to Lark Station, but was unable to be revived. Glancing at a map, Jordan Douglas called upon the rest of the crew to see that the station was fractured and totaled. Zodarion Sphidros made a bow, hoping to get a leg-up on any dangerous things that lurk in the shadows.
 
 {The crew found Wanted Posters, "Dead or Alive" everywhere}
@@ -56,7 +56,7 @@ Isaac Shepherd:
 | +1 emergency-access card |
 | ---------------------------- |
 
-## Chapter 2 - Picking up the Pieces
+# Chapter 2 - Picking up the Pieces
 For one reason or another, the crew arrive back to Lark at a repair station orbiting it, having thrown away the medals stolen prior. Repairs are underway after the wake of the Armadan attack that left the region nearly empty. It was discovered that a malignant tumor, a spy was present before the attack. As the crew searched "The Pit", an attack from an Armadan planetary gun struck the station, almost destroying it and leaving behind a broken Targeter Relay. It had become apparent that someone is still keeping tabs in the Null, and although there was nothing left for them to take, they were sure to burn bridges behind them. A total blackout was initiated following the attacks, but after contacting the Repair Orbital three times, the Repair Orbital was shot out of the skies, killing Tenzent Ronaj in the process. In the ensuing chaos, Samson Barlow was nearly abducted by an Armadan Scout ship that had passed by, but was quickly rescued before it could arrive to the ruins, where-after it continued to the Strange Signal in the area to conduct repairs. The vessel vanished shortly before the crew arrived to the Strange Signal, but they decided to explore the entrance of its bowels only to find a dead man in military garb next to a Relay Return.
 
 Attacking a random Unidentified Syndicate Vessel that contacted them, the crew watch it warp away in real time. The crew arrive at the Anomalous Geode, hoping to fight some answers. Having fought away local alien infestations the crew find a note reading:
