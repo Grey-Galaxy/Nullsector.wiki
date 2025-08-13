@@ -169,12 +169,26 @@ The Crew:
 
 Jordan, Gibba, and also on behalf of Zodarion who casually froze to death in their wooden shelter, agreed to hunt and kill Mark's rival, and to depart with all of their belongings to Mark's crew in return for Rosie-Meesei's revival. Mark dons the Meesei's cloak, satisfied with mission success, and the crew return to the fortification past a galactic war map to warp back to Mark's ship to buy the crew time to prepare for their confrontation with their hunters, with the aid of the Kemak va'as Armada behind them.
 
+# Chapter 6 - Taking Back Lark
+With some help from Mark's crew, Kemak va'as Armada, the crew arrived back to the Lark Region with a rented ship to find that the subsidiary group chasing them had arrived first, guarding Lark, the Temple to Circi, and the local monument, breaking them down for their bare resources. They waste no time, dodging incoming orbital cannon-fire and engaging the point defense systems, with Isaac Shepherd piloting, Gibba Wrec manning the guns, and Jordan overseeing and aiding the crew. The second point defense tower was especially rough, as its 220mm guns rang the ship like a gong, piercing a hull through the bridge and directly landing onto Gibba Wrec's head. Gibba Wrec didn't survive the encounter, and her organs painted the walls and nearby crew members. Subsidiary-sent reinforcements left them with little time, forcing them to act soon or else face a worse threat. The Subsidiary Captain is hiding somewhere, and they had to kill them. The armory was remotely unlocked by Kemak va'as Armada, and what was left the crew donned their armour: Isaac in a brilliant blue subsidiary marauder's suit, and Jordan in an emergency medical outfit.
+
+The final confrontation with the subsidiary captain began, and ended on Lark. Taunts and callouts between the Captain and our Crew. The Subsidiary Captain and Isaac alongside Jordan entered a final duel. Despite the captain's better equipment, Jordan and Isaac ducked for cover, and made constant retreats, slowly draining their munitions supply, matching them shot-for-shot. With all of the bullets on the floor, Isaac and the Captain lunged at each other with knives, both desperate to win the fight whilst Jordan held back, worrying that he may accidentally hit Isaac. A few moments later, the Armadan Subsidiary Captain lied on the ground, their last words "Loyal to the Armada, loyal to-" before making their final gasp of breath.
+
+With the death of their captain, the Armadan reinforcements were forced to retreat, but not before opening fire upon Lark Station one final time, giving Isaac and Jordan no time to escape. The two ran threw the violently-erupting hallways, throwing themselves through the airlock as the station behind them was obliterated.
+
+Isaac, in shock, turned to Jordan and exclaimed:<br/>
+<img width="589" height="424" alt="image" src="https://github.com/user-attachments/assets/f6e2d6bc-0abc-45cc-8923-7c01bf931d7c" />
+
+# The End.
+
+***
+
 # Player Roster
 **jordanaccount** as Jordan Douglas<br/>
 **fune1** as Bloo Johnson<br/>
 **Phaeton_Nocturne** as Samson Barlowe<br/>
 **karallie** as Zodarion Sphidros<br/>
-**thegoose** as Dante Sawdust / Stardust,and Rosie-Meesei<br/>
+**thegoose** as Dante Sawdust / Stardust, and Rosie-Meesei<br/>
 **deltarune2103** as Maxim Ahmedov<br/>
 **wendyribstonofpippin** as Flora Pershing<br/>
 **ruzter7319** as Mary Rose<br/>
