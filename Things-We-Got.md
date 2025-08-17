@@ -23,8 +23,9 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 ## Medical
 * Surgery
 * Fast Ships
-## Salvage
+## Salvage & Engineering
 * Higher Stack Sizes + Spritework
+* Pipe Layering / Stacking & Atmos Rework
 
 # Combat
 * Ship Guns, Missiles, Lasers
