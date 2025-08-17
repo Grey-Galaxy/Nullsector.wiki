@@ -19,8 +19,10 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 ## Expeditionary
 * Expedition Payouts
 * Improved Bounty Implementations
+* Dedicated Expeditions Command Role (Militia Coordinator)
 ## Medical
 * Surgery
+* Fast Ships
 ## Salvage
 * Higher Stack Sizes + Spritework
 
