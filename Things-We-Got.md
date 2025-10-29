@@ -32,6 +32,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Ship Guns, Missiles, Lasers
 * Warp Drive and Shields
 * Hostile AI Ship Ghost Role
+* Lavaland Kinetic Weapons
 
 # Misc Fun
 * Cassette Tapes
