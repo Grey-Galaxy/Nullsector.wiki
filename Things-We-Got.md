@@ -1,5 +1,5 @@
 # Foreword
-By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing) are extensive, and there is always more planned. Nerfs applied to each of these entries in other forks may not exist here.
+By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing) are extensive, and there is always more planned. **Nerfs applied to each of these entries in other forks may not exist here**.
 
 # General
 * _Proper_ MRP Ruleset (See [Rules](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?tab=t.t58w5wl722xm#heading=h.owtja68d6adk))
