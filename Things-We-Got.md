@@ -33,6 +33,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Warp Drive and Shields
 * Hostile AI Ship Ghost Role
 * Lavaland Kinetic Weapons
+* Better Portable Rechargers
 
 # Misc Fun
 * Cassette Tapes
@@ -45,7 +46,6 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Coffee Machines
 * Occasional D&D-Esque Mini-Campaigns
 * Smoothly-Animated Airlocks
-
 
 # Extra Admin Tools
 * Time Transfer Tool (rare circumstances, largely unused)
