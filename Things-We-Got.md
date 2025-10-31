@@ -13,10 +13,10 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Crawling
 
 # Departmental
-## Science
-* Smoothly-Animated Airlocks
+## Science (**NullSci~**)
 * R&D Computer Graphical Tech Tree
-* Reworked Artifact Analysis Console UI
+* Artifact Analyzer Node UI
+* Classic Artifact (Effects on-Trigger)
 ## Expeditionary
 * Expedition Payouts
 * Improved Bounty Implementations
@@ -43,7 +43,9 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Custom Text Highlighting + Lore-Centric Special Text Highlighting
 * Craftable Stairs
 * Coffee Machines
-* Occasional D&D-Esque Mini-Campaigns 
+* Occasional D&D-Esque Mini-Campaigns
+* Smoothly-Animated Airlocks
+
 
 # Extra Admin Tools
 * Time Transfer Tool (rare circumstances, largely unused)
