@@ -21,6 +21,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Expedition Payouts
 * Improved Bounty Implementations
 * Dedicated Expeditions Command Role (Militia Coordinator)
+* Truly Infectious Zombies + Cure
 ## Medical
 * Surgery
 * Fast Ships
@@ -46,6 +47,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Coffee Machines
 * Occasional D&D-Esque Mini-Campaigns
 * Smoothly-Animated Airlocks
+* Emancipation Grid (trash auto-cleanup device)
 
 # Extra Admin Tools
 * Time Transfer Tool (rare circumstances, largely unused)
