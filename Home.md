@@ -26,3 +26,6 @@ Rounds are seven (7) hours long, but nobody is obligated to stay the full durati
 
 ## What separates it from the rest?
 Theres quite a bit, we highly recommend that you check out the [[Things We Got]]. Players needn't be worried about constant admin intervention and meme-rounds, as priorities are roleplay over the rest. Folks are justified in defending themselves with lethal weapons in a classy manner, and antagonists aren't micro-managed. [[Roles]] here are managed a little differently, as there isn't an "official" police force ala the NFSD (Frontier).  When it comes down to it, we honestly aren't too different from other servers, but the familiarity ends with the content.
+
+# Licenses
+All licenses for the code are the standard free-distributed Open-Source ones that other forks share, buy-and-large. These licenses are annotated in-code and in-file. However a notable difference may be code ported from Monolith which uses the Mozilla Public License 2.0 (MPL-2.0). Any code annotated with this license means credit goes to them for that code.
