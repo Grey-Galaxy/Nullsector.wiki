@@ -38,16 +38,18 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 
 # Miscellaneous
 * Cassette Tapes
-* Gilded pAI's
-* Nice Music & Art
-* Fentanyl
 * Custom Text Highlighting + Lore-Centric Special Text Highlighting
 * Craftable Stairs
 * Coffee Machines
+* Craftable Fans
+* Decal Spraypainter
+* Emancipation Grid (trash-cleanup machine)
+* Fentanyl
+* Gilded pAI's
+* Nice Music & Art
 * Occasional D&D-Esque Mini-Campaigns
 * Smoothly-Animated Airlocks
-* Emancipation Grid (trash-cleanup machine)
-* Craftable Fans
+
 ## Other Races
 * Felinids
 * Chitinids
