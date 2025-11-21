@@ -36,10 +36,9 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Lavaland Kinetic Weapons
 * Better Portable Rechargers
 
-# Misc Fun
+# Miscellaneous
 * Cassette Tapes
 * Gilded pAI's
-* The Nullith
 * Nice Music & Art
 * Fentanyl
 * Custom Text Highlighting + Lore-Centric Special Text Highlighting
