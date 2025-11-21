@@ -49,11 +49,12 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Smoothly-Animated Airlocks
 * Emancipation Grid (trash-cleanup machine)
 * Craftable Fans
+## Other Races
+* Felinids
+* Chitinids
 
 # Extra Admin Tools
 * Time Transfer Tool (rare circumstances, largely unused)
 * GetTileCount Command
 * Bank and Checkbalance Commands
 * Node Scanner Command
-
-
