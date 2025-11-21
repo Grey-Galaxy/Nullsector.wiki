@@ -48,6 +48,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Occasional D&D-Esque Mini-Campaigns
 * Smoothly-Animated Airlocks
 * Emancipation Grid (trash-cleanup machine)
+* Craftable Fans
 
 # Extra Admin Tools
 * Time Transfer Tool (rare circumstances, largely unused)
