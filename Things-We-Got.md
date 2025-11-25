@@ -17,6 +17,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * R&D Computer Graphical Tech Tree
 * Artifact Analyzer Node UI
 * Classic Artifact (Effects on-Trigger)
+* Expanded Blueprinting (without lathe nerfs)
 ## Expeditionary
 * Expedition Payouts
 * Improved Bounty Implementations
@@ -28,6 +29,8 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 ## Salvage & Engineering
 * Higher Stack Sizes + Spritework
 * Pipe Layering / Stacking & Atmos Rework
+* Material Silos
+* Salvage Wreck Claimant Stakes
 
 # Combat
 * Ship Guns, Missiles, Lasers
