@@ -30,7 +30,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Higher Stack Sizes + Spritework
 * Pipe Layering / Stacking & Atmos Rework
 * Material Silos
-* Salvage Wreck Claimant Stakes
+* Salvage Wreck [Claimant Stakes](https://github.com/Grey-Galaxy/Nullsector/pull/209)
 
 # Combat
 * Ship Guns, Missiles, Lasers
