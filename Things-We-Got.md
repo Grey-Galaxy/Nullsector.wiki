@@ -39,6 +39,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Hostile AI Ship Ghost Role
 * Lavaland Kinetic Weapons
 * Better Portable Rechargers
+* Anti-Silicon [Ion Weaponry](https://github.com/Grey-Galaxy/Nullsector/pull/198)
 
 # Miscellaneous
 * Cassette Tapes
