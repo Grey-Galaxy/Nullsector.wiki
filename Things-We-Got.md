@@ -11,6 +11,7 @@ By no means is this list exhaustive. The Todo-List**s** on the [NSB](https://doc
 * Ship / Grid Collision Damage
 * Ambient Occlusion
 * Crawling
+* [Buyable POIs](https://github.com/Grey-Galaxy/Nullsector/pull/213)
 
 # Departmental
 ## Science (**NullSci~**)
