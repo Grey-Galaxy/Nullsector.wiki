@@ -6,9 +6,9 @@ A Space Station 14 server with a MRP ruleset.
 * **Demonym:** Nullsec / Nullseccie
 * **Arrangement:** MRP
 * **[[Lore]]:** Separate / Unique
-* **IP:** 88.97.251.110:21003
-* **Our Discord:** [7923bBkYPb](https://discord.gg/7923bBkYPb)
-* **Our Host:** [Singularity Network](https://www.patreon.com/SingularityNetwork)
+* **IP:** -
+* **Our Discord:** -
+* **Our Host:** -
 * Additional documentation [here](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?usp=sharing).
 * Check out our [Guides](https://docs.google.com/document/d/1KWj932ajnTZ7PjBH1D_U1bcHJWaYCDkXgrn-K7vc7CA/edit?tab=t.qmwi92ruqy8n#heading=h.v5ek3jn9zckv) if you are lost, or want to know how certain features work ingame that don't have an ingame guide.
 
